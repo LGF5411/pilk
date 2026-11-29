@@ -16,7 +16,7 @@
     et: {
       '{pack} added': '{pack} lisatud', 'View cart': 'Vaata ostukorvi', 'Full motion': 'Täielik liikumine', 'Reduce motion': 'Vähenda liikumist',
       'Please tick this box.': 'Palun märgi see kast.', 'Please fill this in.': 'Palun täida see väli.', 'This email looks short of a letter. Check it, please.': 'Sellest e-postist näib puuduvat täht. Palun kontrolli.',
-      'Banner': 'Bänner', 'Story': 'Story', '6 × 3 m': '6 × 3 m', 'mm': 'mm', 'h': 'h', 'KB': 'KB', 'min': 'min',
+      'Banner': 'Bänner', 'Story': 'Story', "Café website": "Kohviku veebileht", "example, 5 pages": "näidis, 5 lehte", "Today’s menu first, then the full menu with filters, catering prices and table booking.": "Esmalt tänane menüü, siis kogu menüü filtritega, catering’i hinnad ja laua broneerimine.", "Skincare shop": "Nahahoolduse e-pood", "example on Shopify": "näidis Shopifys", "Catalogue with filters, product pages, a bag and a checkout with card payments.": "Kataloog filtritega, tootelehed, ostukorv ja kaardimaksega kassa.", "Open it": "Ava", '6 × 3 m': '6 × 3 m', 'mm': 'mm', 'h': 'h', 'KB': 'KB', 'min': 'min',
       'The size advertisers buy most. Two lines of headline, the button where the eye ends.': 'Enim ostetud suurus. Kaks rida pealkirja, nupp seal, kuhu pilk lõpuks jõuab.',
       'Everything on one line. The second line steps out, the button stays big enough to hit.': 'Kõik ühel real. Teine rida jääb ära, nupp jääb piisavalt suureks, et sellele vajutada.',
       'Letters narrow to keep their height. Logo on top, action at the bottom.': 'Tähed kitsenevad, et kõrgus säiliks. Logo üleval, tegevus all.',
@@ -48,7 +48,7 @@
     ru: {
       '{pack} added': '{pack}: добавлено', 'View cart': 'В корзину', 'Full motion': 'Полная анимация', 'Reduce motion': 'Меньше анимации',
       'Please tick this box.': 'Пожалуйста, отметьте этот пункт.', 'Please fill this in.': 'Пожалуйста, заполните это поле.', 'This email looks short of a letter. Check it, please.': 'Кажется, в адресе не хватает буквы. Проверьте, пожалуйста.',
-      'Banner': 'Баннер', 'Story': 'Сторис', '6 × 3 m': '6 × 3 м', 'mm': 'мм', 'h': 'ч', 'KB': 'КБ', 'min': 'мин',
+      'Banner': 'Баннер', 'Story': 'Сторис', "Café website": "Сайт кафе", "example, 5 pages": "пример, 5 страниц", "Today’s menu first, then the full menu with filters, catering prices and table booking.": "Сначала меню на сегодня, дальше всё меню с фильтрами, цены на кейтеринг и бронь столика.", "Skincare shop": "Магазин косметики", "example on Shopify": "пример на Shopify", "Catalogue with filters, product pages, a bag and a checkout with card payments.": "Каталог с фильтрами, страницы товаров, корзина и оплата картой.", "Open it": "Открыть", '6 × 3 m': '6 × 3 м', 'mm': 'мм', 'h': 'ч', 'KB': 'КБ', 'min': 'мин',
       'The size advertisers buy most. Two lines of headline, the button where the eye ends.': 'Самый покупаемый размер. Две строки заголовка, кнопка там, где заканчивается взгляд.',
       'Everything on one line. The second line steps out, the button stays big enough to hit.': 'Всё в одну строку. Вторая строка уходит, кнопка остаётся достаточно крупной, чтобы в неё попасть.',
       'Letters narrow to keep their height. Logo on top, action at the bottom.': 'Буквы сужаются, чтобы сохранить высоту. Логотип сверху, действие внизу.',

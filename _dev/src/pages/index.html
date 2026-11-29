@@ -1,5 +1,5 @@
 <!--@ title="Pilk — websites and banner sets for small business, Tallinn" desc="Websites for small businesses and the banner sets that lead to them, in English, Estonian and Russian. You see the design before you pay." js="home" body="p-home" -->
-<section class="hero" id="top" aria-label="One banner, every size">
+<section class="hero" id="top" aria-label="Websites, online shops and banners">
   <div class="hero-stage">
     <div class="hero-intro"><div class="hero-intro-in">
       <p class="eyebrow">{{i:map-pin}}Web and banner studio · Tallinn</p>
@@ -13,6 +13,8 @@
       </ul>
     </div></div>
     <div class="hero-canvas" id="heroCanvas">
+      <div class="hero-tabs" role="tablist" aria-label="What we make"><button type="button" role="tab" data-v="0">{{i:layout-grid}}Websites</button><button type="button" role="tab" data-v="1">{{i:shopping-bag}}Online shops</button><button type="button" role="tab" data-v="2">{{i:layers}}Banners</button></div>
+      <div class="hero-site" id="heroSite"><a class="hero-win" href="demo-cafe.html" tabindex="-1" aria-hidden="true"><span><i></i><i></i><i></i></span><img src="img/demo-cafe.jpg" width="1200" height="750" alt=""></a><a class="hero-win" href="demo-skin.html" tabindex="-1" aria-hidden="true"><span><i></i><i></i><i></i></span><img src="img/demo-skin.jpg" width="1200" height="750" alt=""></a></div>
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="hero-art" id="heroArt"></div>
       <div class="hero-spread" id="heroSpread" aria-hidden="true"></div>
@@ -93,10 +95,26 @@
   <div class="wrap">
     <div class="sec-head">
       <h2 class="h2" data-reveal>Only what we do best</h2>
-      <p class="lead" data-reveal data-delay="80">Six services. For each one we can promise a date, a price and a result before we start.</p>
+      <p class="lead" data-reveal data-delay="80">Two kinds of work: websites and banners. For each service we can promise a date, a price and a result before we start.</p>
     </div>
+    <h3 class="svc-k">{{i:layout-grid}}Websites and online shops</h3>
     <div class="svc">
-      <details class="svc-row" name="svc" data-design="soft-sale" data-sizes="300x250,728x90,160x600,300x600,320x50,970x250" open>
+      <details class="svc-row" name="svc" open>
+        <summary>{{I:layout-grid}}<span class="svc-name">Small-business site</span><span class="svc-plain">Up to seven pages: home, services, prices, about, questions, contact. For a café, a salon, a workshop or a small studio.</span><span class="svc-meta"><b>from €1,190</b><span>{{i:clock}}3 weeks</span></span>{{x:plus}}</summary>
+        <div class="svc-body"><a class="svc-shot" href="demo-cafe.html"><img src="img/demo-cafe.jpg" width="1200" height="750" alt="" loading="lazy"></a><div><ul class="ticks"><li>{{i:check}}Two languages included, a third on request</li><li>{{i:check}}Every page checked on a phone, a tablet and a wide screen</li><li>{{i:check}}A one-page guide: how to change a price or a photo yourself</li></ul><a class="link" href="web.html#site">What a site includes {{i:arrow-right}}</a></div></div>
+      </details>
+      <details class="svc-row" name="svc">
+        <summary>{{I:shopping-bag}}<span class="svc-name">Online shop</span><span class="svc-plain">A shop on Shopify with your design on top. Catalogue, cart and card payments work from the first day, and you add products yourself.</span><span class="svc-meta"><b>from €1,900</b><span>{{i:clock}}4 weeks</span></span>{{x:plus}}</summary>
+        <div class="svc-body"><a class="svc-shot" href="demo-skin.html"><img src="img/demo-skin.jpg" width="1200" height="750" alt="" loading="lazy"></a><div><ul class="ticks"><li>{{i:check}}Home, catalogue with filters, product page, cart and checkout</li><li>{{i:check}}Up to 50 products entered for you, the rest you add in minutes</li><li>{{i:check}}Card and bank-link payments, Omniva and DPD parcel machines</li></ul><a class="link" href="web.html#shop">What a shop includes {{i:arrow-right}}</a></div></div>
+      </details>
+      <details class="svc-row" name="svc">
+        <summary>{{I:panel-top}}<span class="svc-name">Landing page</span><span class="svc-plain">One page for one offer: a sale, a service, an event. The headline matches the ad, and the button is one tap away.</span><span class="svc-meta"><b>from €490</b><span>{{i:clock}}1 week</span></span>{{x:plus}}</summary>
+        <div class="svc-body"><a class="svc-shot" href="demo-spa.html"><img src="img/demo-spa.jpg" width="1200" height="750" alt="" loading="lazy"></a><div><ul class="ticks"><li>{{i:check}}One long page, written and designed around a single action</li><li>{{i:check}}Phone first: most ad clicks come from a phone</li><li>{{i:check}}A form or booking button that reaches your inbox</li></ul><a class="link" href="web.html#landing">What a landing page includes {{i:arrow-right}}</a></div></div>
+      </details>
+    </div>
+    <h3 class="svc-k">{{i:layers}}Banners for your ads</h3>
+    <div class="svc">
+      <details class="svc-row" name="svc" data-design="soft-sale" data-sizes="300x250,728x90,160x600,300x600,320x50,970x250">
         <summary>{{I:scaling}}<span class="svc-name">Resize your banner</span><span class="svc-plain">Send one approved design, get it in every size you need. Re-arranged for each format, never squeezed.</span><span class="svc-meta"><b>€190 for 12 sizes</b><span>{{i:clock}}2 days</span></span>{{x:plus}}</summary>
         <div class="svc-body"><div class="svc-demo"></div><div><ul class="ticks"><li>{{i:check}}Your design stays yours: same fonts, colours, photos</li><li>{{i:check}}Small sizes rewritten to stay readable, not shrunk</li><li>{{i:check}}Files named for Google Ads, Meta and your CMS</li></ul><a class="link" href="studio.html#resize">How resizing works {{i:arrow-right}}</a></div></div>
       </details>
@@ -208,18 +226,19 @@
 
 <section class="sec" id="pricing">
   <div class="wrap">
-    <div class="sec-head"><h2 class="h2" data-reveal>Prices</h2><p class="lead" data-reveal data-delay="80">Fixed before we start, VAT included. Half after the first sketch, half on delivery.</p></div>
+    <div class="sec-head"><h2 class="h2" data-reveal>Banner prices</h2><p class="lead" data-reveal data-delay="80">Fixed before we start, VAT included. Half after the first sketch, half on delivery.</p></div>
     <div class="plans">
       <div class="plan" data-reveal><h3>Ready-made set</h3><p class="price"><small>from</small>€39</p><p class="plan-for">For a clear offer that has to go out this week.</p>
         <ul class="ticks"><li>{{i:layers}}Up to 26 sizes from one design</li><li>{{i:pen-line}}Editable Figma and Canva files</li><li>{{i:clock}}Download now, or we fill it in within 24 h (+€25)</li></ul>
         <a class="btn btn-line" href="shop.html">Shop sets</a></div>
-      <div class="plan is-main" data-reveal data-delay="80"><h3>Custom set</h3><p class="price">€390</p><p class="plan-for">For a campaign that should look like nobody else’s.</p>
+      <div class="plan is-main" data-reveal data-delay="80"><p class="plan-tag">{{i:star}}Recommended</p><h3>Custom set</h3><p class="price">€390</p><p class="plan-for">For a campaign that should look like nobody else’s.</p>
         <ul class="ticks"><li>{{i:layers}}12 sizes of your choice</li><li>{{i:badge-check}}Free first sketch in 48 h</li><li>{{i:rotate-ccw}}Two rounds of edits</li><li>{{i:languages}}Copy in one language included</li></ul>
         <a class="btn" href="brief.html">Start a brief</a></div>
       <div class="plan" data-reveal data-delay="160"><h3>Campaign</h3><p class="price"><small>from</small>€1,490</p><p class="plan-for">For launches that run everywhere at once.</p>
         <ul class="ticks"><li>{{i:layers}}Key visual and up to 40 sizes</li><li>{{i:clapperboard}}Display, social, HTML5 and print</li><li>{{i:languages}}Copy in all three languages</li><li>{{i:file-text}}A one-page guide for your team</li></ul>
         <a class="btn btn-line" href="brief.html?type=campaign">Plan a campaign</a></div>
     </div>
+    <p class="plans-more">{{i:layout-grid}}<span>Need a website? <b>Landing page from €490, site from €1,190, online shop from €1,900.</b></span><a class="link" href="#sites">See the example sites {{i:arrow-right}}</a></p>
     <p class="plans-more">{{i:refresh-cw}}<span>New banners every week? <b>Always-on: €890 a month</b> for up to 60 adaptations.</span><a class="link" href="studio.html#always-on">How it works {{i:arrow-right}}</a></p>
   </div>
 </section>

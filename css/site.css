@@ -167,7 +167,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent-i
 .bnr>div{position:absolute;box-sizing:border-box}
 .b-art{overflow:hidden}
 .b-art svg{width:100%;height:100%;max-width:none}
-.b-head,.b-sub{text-wrap:balance;overflow-wrap:normal}
+.b-head,.b-sub{text-wrap:balance;overflow-wrap:anywhere}
 .b-cta{display:flex;align-items:center;justify-content:center;white-space:nowrap}
 .b-logo{white-space:nowrap}
 .bnr.is-anim .m-float{animation:mfloat 6s ease-in-out infinite alternate}
@@ -772,3 +772,24 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent-i
 .offer-k{display:flex;align-items:center;font-weight:640;color:var(--accent-ink)}.offer-p{display:flex;gap:clamp(24px,4vw,56px)}.offer-p span{display:grid;color:var(--muted);font-size:15px}.offer-p b{font-size:clamp(38px,4vw,60px);font-weight:640;line-height:1;color:var(--ink);letter-spacing:-.02em}
 .offer>div{display:flex;align-items:center;justify-content:flex-end;gap:16px 28px;flex-wrap:wrap}.offer .note{max-width:38ch}
 @media (max-width:1000px){.offer{grid-template-columns:minmax(0,1fr)}.offer>div{justify-content:flex-start}}
+
+/* v3.5: hero shows a site, a shop and banners; services in two groups */
+.hero-tabs{position:absolute;left:0;right:0;top:0;z-index:3;display:flex;justify-content:center;gap:clamp(16px,2.4vw,36px)}
+.hero-tabs button{display:flex;align-items:center;height:40px;font-size:15px;font-weight:580;color:var(--muted);border-bottom:2px solid transparent;white-space:nowrap;transition:color .25s,border-color .25s}
+.hero-tabs button:hover{color:var(--ink)}.hero-tabs button[aria-selected=true]{color:var(--accent-ink);border-color:var(--accent-ink)}
+.hero-site{position:absolute;inset:60px 0 40px;pointer-events:none}
+.hero-win{position:absolute;left:50%;top:50%;display:block;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 34px 70px -34px color-mix(in oklab,var(--accent-ink) 50%,transparent),0 0 0 1px var(--line);opacity:0;visibility:hidden;transform:translate(-50%,-46%) scale(.96);transition:opacity .55s var(--ease),transform .8s var(--ease),visibility 0s .55s}
+.hero-win.on{opacity:1;visibility:visible;transform:translate(-50%,-50%);transition-delay:0s;pointer-events:auto}
+.hero-win>span{display:flex;gap:5px;padding:9px 12px;background:var(--tint)}.hero-win>span i{width:7px;height:7px;border-radius:50%;background:color-mix(in oklab,var(--ink) 22%,transparent)}
+.hero-win img{display:block;width:100%;height:auto}
+#heroArt,.hero .sel,.hero-glow{transition:opacity .45s}
+.hero-canvas.v-site #heroArt,.hero-canvas.v-site .sel,.hero-canvas.v-site .hero-glow,.hero-canvas.v-site .hint{opacity:0!important;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
+.hero.v-site .words-field,.hero.v-site .rail-wrap{visibility:hidden}
+.cap-name .link{margin-left:10px;white-space:nowrap}
+.svc-k{display:flex;align-items:center;font-size:15px;font-weight:600;color:var(--accent-ink);margin:0 0 14px}.svc+.svc-k{margin-top:56px}
+.svc-shot{display:block;align-self:start;border-radius:8px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}.svc-shot img{display:block;width:100%;height:auto;transition:transform .8s var(--ease)}
+@media (hover:hover) and (pointer:fine){.svc-shot:hover img{transform:scale(1.03)}}
+.plan-tag{display:flex;align-items:center;font-size:14px;font-weight:600;color:var(--accent-ink);margin:-8px 0 10px}.plan-tag .ico-s{margin-right:6px}
+.plans-more+.plans-more{margin-top:0;border-top:0;padding-top:12px}
+@media (max-width:960px){.hero-site{inset:48px 0 30px}.hero-tabs button{font-size:14px}}
+.plan{position:relative}.plan-tag{position:absolute;top:8px;margin:0}

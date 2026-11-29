@@ -85,7 +85,7 @@
     if (!text || w < 2 || h < 2) return 0;
     w = Math.floor(w);   // scrollWidth is whole pixels: a fractional box could never 'fit'
     if (!meas) { meas = document.createElement('div'); meas.setAttribute('aria-hidden', 'true'); document.body.appendChild(meas); }
-    meas.style.cssText = 'position:absolute;left:-10000px;top:0;visibility:hidden;pointer-events:none;overflow-wrap:normal;' + style + 'width:' + w + 'px;white-space:' + (nowrap ? 'nowrap' : 'normal') + ';';
+    meas.style.cssText = 'position:absolute;left:-10000px;top:0;visibility:hidden;pointer-events:none;overflow-wrap:anywhere;' + style + 'width:' + w + 'px;white-space:' + (nowrap ? 'nowrap' : 'normal') + ';';
     meas.textContent = text;
     var a = lo, b = Math.max(lo, hi), best = 0;
     for (var i = 0; i < 11; i++) {
