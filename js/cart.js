@@ -41,11 +41,14 @@
   $('#backCart').addEventListener('click', function () { show('cart'); render(); history.replaceState(null, '', location.pathname); });
   $('#checkout').addEventListener('submit', function (e) {
     e.preventDefault(); if (!P.check(this)) return;
-    var no = 'PK-' + (20000 + Math.floor(Math.random() * 70000));
+    var no = 'PK-' + (20000 + Math.floor(Math.random() * 70000)), f = this, o = f.querySelector('[name=order]') || f.appendChild(document.createElement('input'));
+    o.type = 'hidden'; o.name = 'order'; o.value = no + ' ' + JSON.stringify(P.cart.items());
+    P.send(f, function () {
     P.cart.save([]); P.store.set('pilk-promo', '');
     $('#orderNo').textContent = P.t('Order {no} received.', { no: no });
     $('#orderLead').textContent = P.t('Thank you. The invoice and download links go to {email}.', { email: $('#cEmail').value.trim() });
     show('done'); var d = $('#doneView'); d.setAttribute('tabindex', '-1'); d.focus(); scrollTo({ top: 0 });
+    });
   });
   render();
   if (location.hash === '#checkout' && P.cart.count()) show('checkout'); else show('cart');

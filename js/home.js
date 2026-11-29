@@ -28,9 +28,15 @@
     function railMeasure() { railPos = railBtns.map(function (b) { return [b.offsetLeft, b.offsetWidth]; }); }
     rail.addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
-      var p = (+b.getAttribute('data-i') / (KEYS.length - 1)) * MORPH, top = hero.getBoundingClientRect().top + scrollY + p * (hero.offsetHeight - innerHeight);
-      scrollTo({ top: top + 2, behavior: P.soft ? 'auto' : 'smooth' });
+      go(+b.getAttribute('data-i'), true);
     });
+    /* sizes change by themselves, by the arrows or by the rail: never by scrolling */
+    var idx = 0, held = 0, over = false, seen = true;
+    function go(i, byHand) { idx = (i + KEYS.length) % KEYS.length; if (byHand) held = Date.now() + 12000; kick(); }
+    $$('.rail-arrow', hero).forEach(function (b) { b.addEventListener('click', function () { go(idx + (+b.getAttribute('data-d')), true); }); });
+    [canvas, $('.hero-foot', hero)].forEach(function (el) { el.addEventListener('pointerenter', function () { over = true; }); el.addEventListener('pointerleave', function () { over = false; }); });
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { seen = es[0].isIntersecting; }, { threshold: .35 }).observe(hero);
+    setInterval(function () { if (ready && !P.soft && seen && !over && !document.hidden && Date.now() > held && document.activeElement !== input) go(idx + 1); }, 3600);
 
     function spreadList() {
       return small ? ['300x250', '728x90', '160x600', '1080x1080', '1080x1920', 'billboard', '300x600', '1200x628', '320x50', '970x250', 'rollup', 'citylight', '1584x396', 'a1'] : P.packs.all.sizes;
@@ -95,19 +101,16 @@
         end.style.visibility = sp > .6 ? 'visible' : 'hidden';
         cap.style.opacity = (1 - sp).toFixed(3);
       }
-      stage.classList.toggle('is-on', p > .02);
-      hint.style.opacity = (1 - P.clamp(p / .03, 0, 1)).toFixed(2);
     }
-    function measure() { var r = hero.getBoundingClientRect(); target = P.clamp(-r.top / Math.max(1, r.height - innerHeight), 0, 1); }
+    function measure() { target = idx / (KEYS.length - 1) * MORPH; }
     function frame(now) {
       raf = 0; if (!ready) return;
       var dt = Math.min(50, now - (last || now - 16)); last = now;
-      if (P.soft) cur = target; else { cur += (target - cur) * (1 - Math.exp(-dt / 120)); if (Math.abs(target - cur) < .0003) cur = target; }
+      if (P.soft) cur = target; else { cur += (target - cur) * (1 - Math.exp(-dt / 230)); if (Math.abs(target - cur) < .0003) cur = target; }
       draw(cur);
       if (cur !== target) raf = requestAnimationFrame(frame); else last = 0;
     }
     function kick() { measure(); if (!raf) raf = requestAnimationFrame(frame); }
-    addEventListener('scroll', kick, { passive: true });
     addEventListener('resize', function () { var s = innerWidth < 700; live.opt.area = s ? .5 : .34; if (ready && s !== small) { small = s; buildSpread(); } railMeasure(); kick(); });
     if (window.ResizeObserver) new ResizeObserver(function () { if (ready) { layoutSpread(); kick(); } }).observe(canvas);
     document.addEventListener('pilk:refit', function () { if (ready) build(); });
@@ -132,7 +135,7 @@
   if (B) (function () {
     var scr = $('.blink-screen', B), cnt = $('.blink-count', B), q = $('.blink-q', B), step = $('.blink-step', B), opts = $('.blink-opts', B), go = $('#blinkGo'), busy = $('.busy', B);
     var clean = new P.Live($('#blinkB'), P.design('soft-sale'), { text: { head: P.t('Coats −30%'), sub: P.t('Until Sunday'), cta: P.t('Shop coats') }, fw: .98, fh: .98, anim: false });
-    var OPTS = [P.t('Shoes −20%'), P.t('Coats −30%'), P.t('Bags −50%')], RIGHT = 1, round = 0, ans = [];
+    var OPTS = [P.t('Everything −50%'), P.t('Shoes −20%'), P.t('Coats −30%'), P.t('Bags −50%')], RIGHT = 2, LOUD = [0, 3], round = 0, ans = [];   // only coats are on sale; the −50% was an 'up to' on nothing named
     function fitBusy() { var w = scr.clientWidth, h = scr.clientHeight; busy.style.setProperty('--bs', Math.min(w / 300, h / 250) * .98); }
     addEventListener('resize', function () { fitBusy(); clean.refresh(); });
     P.ready(function () { fitBusy(); clean.go('300x250'); });
@@ -157,10 +160,10 @@
       if (!round) { round = 1; opts.hidden = true; q.textContent = P.t('Noted. Now the same offer, designed by us.'); setTimeout(run, 1300); }
       else result();
     });
-    function line(i, label) { var ok = ans[i] === RIGHT; return '<li>' + P.ico(ok ? 'circle-check' : 'triangle-alert') + '<span><b>' + label + ':</b> ' + P.t('you picked “{opt}”.', { opt: OPTS[ans[i]] }) + ' ' + P.t(ok ? 'Right.' : i ? 'Half a second is short. That is the point.' : 'The loudest number won, not the offer.') + '</span></li>'; }
+    function line(i, label) { var ok = ans[i] === RIGHT; return '<li>' + P.ico(ok ? 'circle-check' : 'triangle-alert') + '<span><b>' + label + ':</b> ' + P.t('you picked “{opt}”.', { opt: OPTS[ans[i]] }) + ' ' + P.t(ok ? 'Right.' : LOUD.indexOf(ans[i]) > -1 ? 'The loudest number won, not the offer.' : 'Half a second is short. That is the point.') + '</span></li>'; }
     function result() {
       opts.hidden = true; show('both'); step.textContent = P.t('Result');
-      q.innerHTML = P.t('The offer was <b>{offer}</b> both times.', { offer: OPTS[RIGHT] }) + '<ul class="blink-res">' + line(0, P.t('Busy banner')) + line(1, P.t('Our banner')) + '</ul>';
+      q.innerHTML = P.t('The offer was <b>{offer}</b> both times.', { offer: OPTS[RIGHT] }) + ' ' + P.t('The big −50% was “up to”, on models it never named.') + '<ul class="blink-res">' + line(0, P.t('Busy banner')) + line(1, P.t('Our banner')) + '</ul>';
       go.hidden = false; go.lastChild.textContent = ' ' + P.t('Try again'); round = 0; ans = [];
     }
     go.addEventListener('click', function () { round = 0; ans = []; run(); });
