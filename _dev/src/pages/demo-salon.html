@@ -1,7 +1,12 @@
 <!--@ title="Sõnajalg salon — example design by Pilk" desc="Example small-business site for a beauty salon: build your visit and see the time and the price." layout="bare" i18n="off" robots="noindex" body="demo d-salon" type="site" ex="salon" -->
-<i class="sl-blob" aria-hidden="true"></i>
-<header class="dw sl-top"><a class="sl-logo" href="#main">Sõnajalg</a><nav><a href="#visit">Services</a><a href="#team">Team</a><a href="#find">Find us</a></nav></header>
-<section class="dw sl-hero"><h1>Pick what you need.<br>See the time and the price.</h1><p>No calls, no “from” prices. Tick the services and the visit adds itself up.</p></section>
+<i class="sl-blob" aria-hidden="true"></i><i class="sl-blob sl-blob2" aria-hidden="true"></i>
+<header class="dw sl-top"><nav><a href="#visit">Services</a><a href="#team">Team</a></nav><a class="sl-logo" href="#main">Sõnajalg</a><nav class="sl-r"><a href="#faq">Before you come</a><a class="sl-book" href="#visit">Book</a></nav></header>
+<section class="dw sl-hero">
+  <p class="sl-eye">Hair · Face · Hands · Telliskivi, Tallinn</p>
+  <h1>Pick what you need.<br>See the time and the price.</h1>
+  <p class="sl-sub">No calls, no “from” prices. Tick the services and the visit adds itself up.</p>
+  <div class="sl-stage"><p class="sl-note sl-n1">{{i:clock}}Tue–Sat, 10–19</p><figure class="sl-photo"><img src="img/photo-salon.jpg" width="896" height="1200" alt="A quiet salon corner: a leather chair, a round mirror and a fern by the window" fetchpriority="high"></figure><p class="sl-note sl-n2">{{i:leaf}}Plant-based products only</p></div>
+</section>
 <section class="dw sl-visit" id="visit">
   <div class="sl-groups">
     <h2>{{i:scissors}}Hair</h2>
@@ -17,8 +22,13 @@
   </div>
   <aside class="sl-sum" aria-live="polite"><p class="sl-k">Your visit</p><p class="sl-empty" id="slEmpty">Tick a service to start.</p><ul id="slList"></ul>
     <dl><div><dt>{{i:clock}}Time</dt><dd id="slTime">0 min</dd></div><div><dt>{{i:euro}}Total</dt><dd id="slTotal">€0</dd></div></dl>
-    <a class="sl-btn" href="#find">Book this visit {{i:arrow-right}}</a><p class="sl-note">You pay at the salon. Cancel free up to 12 hours before.</p></aside>
+    <p class="sl-k">Pick a time</p><div class="sl-slots" id="slSlots"><button type="button">Tue 10:00</button><button type="button">Tue 14:30</button><button type="button">Wed 11:00</button><button type="button">Thu 16:00</button><button type="button">Sat 12:30</button></div>
+    <button type="button" class="sl-btn" id="slBook">Book this visit {{i:arrow-right}}</button><p class="sl-note2" id="slMsg">You pay at the salon. Cancel free up to 12 hours before.</p></aside>
 </section>
 <section class="dw sl-team" id="team"><h2>Three pairs of hands</h2>
-  <ul><li data-reveal><b>Marta</b><span>Colour, long hair, patient with first-timers</span></li><li data-reveal data-delay="80"><b>Ingrid</b><span>Short cuts, fringes, brows</span></li><li data-reveal data-delay="160"><b>Dasha</b><span>Skin, hands, a very quiet room</span></li></ul></section>
-<footer class="dw sl-foot" id="find"><p>{{i:map-pin}}Telliskivi 60, Tallinn</p><p>{{i:clock}}Tue–Sat 10–19</p><p>{{i:phone}}+372 5550 0177</p></footer>
+  <ul><li data-reveal><i>M</i><b>Marta</b><span>Colour, long hair, patient with first-timers</span></li><li data-reveal data-delay="80"><i>I</i><b>Ingrid</b><span>Short cuts, fringes, brows</span></li><li data-reveal data-delay="160"><i>D</i><b>Dasha</b><span>Skin, hands, a very quiet room</span></li></ul></section>
+<section class="dw sl-faq" id="faq"><h2>Before you come</h2>
+  <details open><summary>Do I need to wash my hair first?</summary><p>No. Every hair service starts with a wash, and it is in the time we show.</p></details>
+  <details><summary>Can I bring a photo of what I want?</summary><p>Please do. A photo saves ten minutes of explaining and a lot of guessing.</p></details>
+  <details><summary>What if I am late?</summary><p>Up to ten minutes is fine. After that we shorten the visit, not the next person’s.</p></details></section>
+<footer class="dw sl-foot"><a class="sl-logo" href="#main">Sõnajalg</a><p>{{i:map-pin}}Telliskivi 60, Tallinn</p><p>{{i:phone}}+372 5550 0177</p><p><a href="#main">Instagram</a> · <a href="#main">Facebook</a></p></footer>

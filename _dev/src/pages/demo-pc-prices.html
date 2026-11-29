@@ -1,0 +1,12 @@
+<!--@ title="Price list — Kord. Example site by Pilk" desc="Example: a searchable price list of a computer service, with the time and the price of every job." layout="bare" i18n="off" robots="noindex" body="demo d-pc" type="site" ex="pc" css="ex-pc" js="ex-pc" -->
+{{part:pc-head}}
+<section class="p-sec p-page"><p class="p-k">Price list</p><h1>Every job, with its price and its time.</h1>
+  <p class="p-lead">Work only, unless the line says “with part”; other parts are added at their invoice price. Mac jobs cost about a fifth more, because they take longer to open.</p>
+  <div class="p-find"><label class="p-srch">{{i:search}}<input type="search" id="pQ" placeholder="Search: screen, battery, Windows…" aria-label="Search the price list"></label>
+    <div class="p-seg p-cats" id="pCats" role="group" aria-label="Category"><button type="button" aria-pressed="true" data-c="">All</button><button type="button" aria-pressed="false" data-c="repair">Repair</button><button type="button" aria-pressed="false" data-c="clean">Cleaning</button><button type="button" aria-pressed="false" data-c="soft">Software</button><button type="button" aria-pressed="false" data-c="up">Upgrade</button><button type="button" aria-pressed="false" data-c="data">Data</button></div></div>
+  <p class="p-cnt" id="pCnt" aria-live="polite"></p>
+  <table class="p-tbl p-full"><thead><tr><th>Job</th><th>What is included</th><th>{{i:clock}}Time</th><th>{{i:banknote}}Price</th></tr></thead><tbody id="pRows"></tbody></table>
+  <p class="p-none" id="pNone" hidden>Nothing by that name. Describe the problem instead: <a class="p-link" href="demo-pc-book.html">book a free diagnosis</a></p>
+  <ul class="p-notes"><li>{{i:info}}Prices include VAT.</li><li>{{i:info}}If the diagnosis finds something else, we call before doing anything.</li><li>{{i:info}}Not fixed means not charged.</li></ul></section>
+<section class="p-sec p-end"><h2>Bring it in, or we collect it.</h2><p>Diagnosis is free and takes a day. You hear the price before anything is opened.</p><a class="p-btn" href="demo-pc-book.html">Book a repair {{i:arrow-right}}</a></section>
+{{part:pc-foot}}

@@ -1,0 +1,22 @@
+<!--@ title="Visit and book a table — Mõnus. Example site by Pilk" desc="Example: opening hours with today marked, the way there, a table booking form and the practical questions." layout="bare" robots="noindex" body="demo d-mon" type="site" ex="cafe" css="ex-cafe" js="ex-cafe-i18n ex-cafe" -->
+<div class="m-wrap"><div class="m-main">
+  <p class="m-day">{{i:map-pin}}Visit</p>
+  <h1>Kotzebue 9, by the window.</h1>
+  <p class="m-lead">Three minutes on foot from the Balti jaam market. Walk-ins are fine; at lunch a booked table saves you the queue.</p>
+  <div class="m-visit"><dl class="m-hours" id="mHours"><div data-d="1"><dt>Monday</dt><dd>8–17</dd></div><div data-d="2"><dt>Tuesday</dt><dd>8–17</dd></div><div data-d="3"><dt>Wednesday</dt><dd>8–17</dd></div><div data-d="4"><dt>Thursday</dt><dd>8–17</dd></div><div data-d="5"><dt>Friday</dt><dd>8–17</dd></div><div data-d="6"><dt>Saturday</dt><dd>10–16</dd></div><div data-d="0"><dt>Sunday</dt><dd>closed</dd></div></dl>
+    <svg class="m-map" viewBox="0 0 320 240" role="img" aria-label="Map: Mõnus is on Kotzebue street, between the market and the sea"><path d="M0 150 L320 90 M60 0 L120 240 M200 0 L250 240 M0 50 L320 15 M0 215 L320 190" stroke="#ecd49c" stroke-width="11" fill="none"/><path d="M0 30 C90 5 220 0 320 -8" stroke="#bfe0f0" stroke-width="30" fill="none"/><rect x="232" y="140" width="56" height="34" fill="#f3dfae"/><text x="260" y="162">MARKET</text><text x="60" y="22">SEA</text><circle cx="150" cy="122" r="9" fill="#d6431f"/><circle cx="150" cy="122" r="18" fill="none" stroke="#d6431f" stroke-width="2" class="m-ping"/><text x="150" y="104" class="me">MÕNUS</text></svg></div>
+  <ul class="m-way"><li>{{i:tram-front}}Tram 1 or 2 to “Balti jaam”, then 250 m</li><li>{{i:bike}}Six bike hoops by the door</li><li>{{i:dog}}Dogs are welcome, there is a water bowl</li><li>{{i:credit-card}}Cards and cash</li></ul>
+  <section id="book"><h2>Book a table</h2>
+    <form class="df m-form" novalidate><label>Your name<input name="name" required autocomplete="name"></label><label>Phone<input name="phone" type="tel" required autocomplete="tel"></label><label>Day<input name="day" type="date" required></label>
+      <label>Time<select name="time"><option>11:30</option><option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option></select></label>
+      <fieldset class="m-seats w"><legend>People</legend><label><input type="radio" name="ppl" value="2" checked><span>2</span></label><label><input type="radio" name="ppl" value="3"><span>3</span></label><label><input type="radio" name="ppl" value="4"><span>4</span></label><label><input type="radio" name="ppl" value="5"><span>5</span></label><label><input type="radio" name="ppl" value="6"><span>6</span></label><label><input type="radio" name="ppl" value="8"><span>7–8</span></label></fieldset>
+      <label class="w">A note, if you like<input name="note" placeholder="High chair, a birthday, the window table"></label>
+      <button type="submit" class="m-btn">Book the table {{i:arrow-right}}</button><p class="m-note w">{{i:info}}<span>We hold a table for fifteen minutes. More than eight people: call us, we will join the tables.</span></p></form></section>
+  <section><h2>Good to know</h2>
+    <details open><summary>Can I work here with a laptop?</summary><p>Before 11 and after 14, gladly, and there is wifi. At lunch the tables are for eating: twenty seats go quickly.</p></details>
+    <details><summary>Do you have something for children?</summary><p>Two high chairs, half portions of any main at half price, and crayons that mostly still have their tips.</p></details>
+    <details><summary>Can I take food away?</summary><p>Everything on the menu. Bring your own box and the soup is 50 cents cheaper.</p></details>
+    <details><summary>Is the café step-free?</summary><p>One low step at the door and a ramp we put down in ten seconds: knock on the window. The toilet is wide enough for a wheelchair.</p></details>
+    <details><summary>Can we have the whole place for an evening?</summary><p>Yes, after 17:00, for up to 24 people. Write to tere@monus.example and tell us what the evening is for.</p></details></section>
+  {{part:cafe-foot}}
+</div>{{part:cafe-side}}</div>

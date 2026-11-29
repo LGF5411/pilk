@@ -1,19 +1,25 @@
 <!--@ title="Laine Spa — example design by Pilk" desc="Example small-business site for a spa hotel: plan a weekend and see one quiet bill." layout="bare" i18n="off" robots="noindex" body="demo d-spa" type="site" ex="spa" -->
-<header class="dw sp-top"><a class="sp-logo" href="#main">Laine Spa</a><nav><a href="#day">A day here</a><a href="#rooms">Rooms</a></nav></header>
-<section class="dw sp-hero">
-  <div><h1>Two nights, one quiet bill.</h1><p>A small spa hotel on the coast, an hour from Tallinn. Set your weekend below; the price is the price.</p></div>
-  <svg class="sp-rip" viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="30"/><circle cx="150" cy="150" r="70"/><circle cx="150" cy="150" r="110"/><circle cx="150" cy="150" r="145"/></svg>
+<header class="sp-top"><a class="sp-logo" href="#main">Laine</a><div class="sp-tr"><a href="#plan">Plan a weekend</a><button type="button" class="sp-mbtn" id="spMenu" aria-expanded="false" aria-controls="spNav">Menu</button></div></header>
+<nav class="sp-nav" id="spNav" hidden><a href="#plan">Plan a weekend</a><a href="#day">A day here</a><a href="#rooms">Rooms</a><a href="#find">Find us</a></nav>
+<section class="sp-hero">
+  <figure class="sp-photo"><img src="img/photo-spa.jpg" width="1200" height="896" alt="An indoor pool with a large window onto pine trees and morning mist" fetchpriority="high"></figure>
+  <div class="sp-ht"><p class="sp-eye">Laulasmaa · an hour from Tallinn</p><h1>Two nights,<br><em>one quiet bill.</em></h1><p>A small spa hotel on the coast. Twelve rooms, one pool, a sauna that is always warm. Set your weekend below; the price is the price.</p><a class="sp-link" href="#plan">Plan your weekend</a></div>
 </section>
-<section class="dw sp-plan">
+<section class="dw sp-plan" id="plan"><h2>Your weekend</h2>
   <div class="sp-row"><span>{{i:calendar-days}}Nights</span><div class="sp-step"><button type="button" id="spMinus" aria-label="One night fewer">{{i:minus}}</button><b id="spN">2</b><button type="button" id="spPlus" aria-label="One night more">{{i:plus}}</button></div></div>
   <div class="sp-row"><span>{{i:users}}Guests</span><b>2</b></div>
   <label class="sp-row"><span><input type="checkbox" id="spMas">Massage for two, 50 minutes</span><b>+€60</b></label>
   <label class="sp-row"><span><input type="checkbox" id="spDin">Dinner on the first evening</span><b>+€48</b></label>
-  <div class="sp-total"><span>Your weekend</span><b id="spT">€249</b><a href="#rooms">Check dates {{i:arrow-right}}</a></div>
+  <div class="sp-total"><span>One bill</span><b id="spT">€249</b><a href="#find">Check dates {{i:arrow-right}}</a></div>
   <p class="sp-note">Breakfast, sauna and the pool are always included.</p>
 </section>
 <section class="dw sp-day" id="day"><h2>A day here</h2>
   <ol><li data-reveal><time>8:00</time><p>The sauna is warm. Nobody is in it yet.</p></li><li data-reveal><time>10:00</time><p>Breakfast, until whenever you come down.</p></li><li data-reveal><time>14:00</time><p>Massage, then the pool, then nothing.</p></li><li data-reveal><time>19:00</time><p>Dinner from what the coast gave this week.</p></li><li data-reveal><time>22:00</time><p>Quiet hours. The sea keeps talking.</p></li></ol></section>
 <section class="dw sp-rooms" id="rooms"><h2>Rooms</h2>
-  <ul><li data-reveal><b>Pine</b><span>forest side, 24 m²</span><em>€119 a night</em></li><li data-reveal><b>Dune</b><span>sea side, balcony, 28 m²</span><em>€139 a night</em></li><li data-reveal><b>Loft</b><span>top floor, bath by the window, 40 m²</span><em>€189 a night</em></li></ul></section>
-<footer class="dw sp-foot"><p>{{i:map-pin}}Ranna tee 4, Laulasmaa</p><p>{{i:phone}}+372 5550 0163</p></footer>
+  <div class="sp-rw"><div class="sp-rtabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-r="0">Pine</button><button type="button" role="tab" aria-selected="false" data-r="1">Dune</button><button type="button" role="tab" aria-selected="false" data-r="2">Loft</button></div>
+    <div class="sp-rd" aria-live="polite"><p class="sp-rn" id="spRn">Pine</p><p id="spRd">Forest side, quiet, the smallest and the warmest.</p>
+      <ul><li>{{i:ruler}}<span id="spRs">24 m²</span></li><li>{{i:bed-double}}<span id="spRb">Double bed</span></li><li>{{i:sun}}<span id="spRv">Morning light</span></li></ul><p class="sp-rp"><b id="spRp">€119</b> a night</p></div></div></section>
+<section class="dw lx" id="know"><h2>Good to know</h2>
+  <div class="lx-two"><ul class="lx-facts"><li>{{i:clock}}<b>Check-in 15:00, check-out 12:00</b><span>The spa is yours from noon on the day you arrive.</span></li><li>{{i:car}}<b>35 minutes from Tallinn</b><span>Free parking; bus 108 stops at the gate.</span></li><li>{{i:baby}}<b>Quiet house</b><span>Guests from 14 years. Family weekends are the first of every month.</span></li><li>{{i:utensils}}<b>Breakfast until 11</b><span>In the price, also in your room.</span></li></ul>
+    <div><details open><summary>What should I bring?</summary><p>A swimsuit. Robes, slippers and towels wait in the room, and the sauna hats are ours to lend.</p></details><details><summary>Can I cancel?</summary><p>Free until seven days before. After that we move your dates once, at no cost.</p></details><details><summary>Is the pool open at night?</summary><p>Until 23:00, and from 7:00 for the people who like it empty.</p></details><details><summary>Do you have gift cards?</summary><p>Yes, for any sum or for a named weekend. They arrive by e-mail in a minute, or by post in a paper envelope.</p></details></div></div></section>
+<footer class="dw sp-foot" id="find"><p class="sp-logo">Laine</p><div><p>{{i:map-pin}}Ranna tee 4, Laulasmaa</p><p>{{i:phone}}+372 5550 0163</p><p>Check-in from 15, check-out until 12</p></div></footer>

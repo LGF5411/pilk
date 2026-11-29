@@ -1,0 +1,29 @@
+<!--@ title="Catering — Mõnus. Example site by Pilk" desc="Example: café catering with three lunches, a price calculator and an order form." layout="bare" robots="noindex" body="demo d-mon" type="site" ex="cafe" css="ex-cafe" js="ex-cafe-i18n ex-cafe" -->
+<div class="m-wrap"><div class="m-main">
+  <p class="m-day">{{i:truck}}Catering</p>
+  <h1>Lunch that arrives warm.</h1>
+  <p class="m-lead">For offices, birthdays and long meetings in Tallinn. Order two working days ahead; we bring it in warm boxes and come back for them.</p>
+  <section><h2>Count your order</h2>
+    <form class="m-calc" id="mCalc" onsubmit="return false">
+      <fieldset class="m-pk"><legend>What</legend>
+        <label><input type="radio" name="pk" value="9" data-n="Soup lunch" checked><span><b>Soup lunch</b><em>€9 a person</em><small>soup, bread, a cardamom bun</small></span></label>
+        <label><input type="radio" name="pk" value="15" data-n="Full lunch"><span><b>Full lunch</b><em>€15 a person</em><small>soup, a main, something sweet</small></span></label>
+        <label><input type="radio" name="pk" value="6" data-n="Coffee break"><span><b>Coffee break</b><em>€6 a person</em><small>coffee, buns, fruit</small></span></label></fieldset>
+      <label class="m-rng">{{i:users}}People <output id="mPplO">15</output><input type="range" id="mPpl" min="8" max="60" value="15"></label>
+      <fieldset class="m-ex"><legend>Extras</legend><label><input type="checkbox" id="mDr"> Rhubarb lemonade and water, +€2 a person</label><label><input type="checkbox" id="mFar"> Delivery outside Kalamaja and the centre, +€15</label></fieldset>
+      <div class="m-sum" aria-live="polite"><p><span id="mSumT">15 × Soup lunch</span><b id="mSum">€135</b></p><p class="m-note">{{i:info}}<span id="mSumN">Delivery in Kalamaja and the centre is free. Vegan and gluten-free portions cost the same.</span></p></div>
+    </form></section>
+  <section><h2>How it goes</h2>
+    <ol class="m-steps"><li data-reveal>{{I:calendar-days}}<b>Two days before</b><span>You send the form. We call back the same day and agree the menu and the hour.</span></li><li data-reveal data-delay="80">{{I:thermometer-sun}}<b>On the day</b><span>We bring it warm, set it on your table and leave plates, spoons and napkins.</span></li><li data-reveal data-delay="160">{{I:recycle}}<b>After</b><span>We come back for the boxes. You get one invoice, paid by bank transfer.</span></li></ol></section>
+  <section id="order"><h2>Send the order</h2>
+    <form class="df m-form" novalidate><label>Your name<input name="name" required autocomplete="name"></label><label>Phone<input name="phone" type="tel" required autocomplete="tel"></label><label>Day<input name="day" type="date" required></label><label>Time it should be on the table<select name="time"><option>11:30</option><option>12:00</option><option>12:30</option><option>13:00</option><option>15:00</option></select></label>
+      <label class="w">Address<input name="addr" required autocomplete="street-address"></label><label class="w">Allergies, vegan portions, anything else<textarea name="note" rows="3"></textarea></label>
+      <p class="m-pick w" id="mPick">{{i:package-check}}<span>15 × Soup lunch · €135</span></p>
+      <button type="submit" class="m-btn">Send the order {{i:arrow-right}}</button></form></section>
+  <section><h2>Asked before ordering</h2>
+    <details open><summary>What is the smallest order?</summary><p>Eight people. For fewer, come in: the big table by the window seats eight and can be booked.</p></details>
+    <details><summary>Can you do it for tomorrow?</summary><p>Sometimes. Call before 10:00 and we will tell you honestly. The soup lunch is the easiest to do at short notice.</p></details>
+    <details><summary>Do you bring plates and cutlery?</summary><p>Yes, real ones, and we take them back unwashed. If you want paper for a picnic, say so in the form.</p></details>
+    <details><summary>How do we pay?</summary><p>By invoice after the lunch, seven days to pay. For private parties we ask for half in advance.</p></details></section>
+  {{part:cafe-foot}}
+</div>{{part:cafe-side}}</div>

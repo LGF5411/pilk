@@ -1,0 +1,14 @@
+<!--@ title="The whole menu — Mõnus. Example site by Pilk" desc="Example: a café menu you can filter by vegetarian, vegan, gluten-free and lactose-free, with allergens under every dish." layout="bare" robots="noindex" body="demo d-mon" type="site" ex="cafe" css="ex-cafe" js="ex-cafe-i18n ex-cafe" -->
+<div class="m-wrap"><div class="m-main">
+  <p class="m-day">{{i:utensils}}The whole menu</p>
+  <h1>Short on purpose.</h1>
+  <p class="m-lead">Twenty-four things we make well. Tell us about an allergy before you order and we will check the pot, not the list.</p>
+  <div class="m-filter" role="group" aria-label="Show only"><button type="button" aria-pressed="false" data-t="v">{{i:leaf}}Vegetarian</button><button type="button" aria-pressed="false" data-t="vg">{{i:sprout}}Vegan</button><button type="button" aria-pressed="false" data-t="gf">{{i:wheat-off}}Gluten-free</button><button type="button" aria-pressed="false" data-t="lf">{{i:milk-off}}Lactose-free</button></div>
+  <p class="m-count" id="mCount" aria-live="polite"></p>
+  <nav class="m-cats" id="mCats" aria-label="Sections of the menu"></nav>
+  <div id="mMenu"></div>
+  <p class="m-empty" id="mEmpty" hidden>Nothing on the menu is all of that at once. <button type="button" id="mClear">Show everything</button></p>
+  <template id="tg-v">{{i:leaf}}</template><template id="tg-vg">{{i:sprout}}</template><template id="tg-gf">{{i:wheat-off}}</template><template id="tg-lf">{{i:milk-off}}</template>
+  <section class="m-deal" data-reveal><p>Lunch deal, weekdays 11–15</p><h2>Soup + bread <b>€7.90</b></h2><p>Any soup, as much bread as you like.</p></section>
+  {{part:cafe-foot}}
+</div>{{part:cafe-side}}</div>

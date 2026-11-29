@@ -199,11 +199,11 @@ def seo(fname, lang, title, desc, noindex, ld, d):
 # leftovers too short to be text runs (numbers with units), then euro amounts in ET/RU style: "€1,490" -> "1490 €"
 FIX = {'et': [('>€890/mo<', '>890 €/kuu<')],
        'ru': [('>€890/mo<', '>890 €/мес<'), ('>50 ms<', '>50 мс<'), ('>1 s<', '>1 с<'), ('>48 h<', '>48 ч<'), ('>150 KB<', '>150 КБ<')]}
-MONEY = re.compile(r'(\+?)€(\d{1,3}(?:,\d{3})+|\d+)(?:–€?(\d{1,3}(?:,\d{3})+|\d+))?')
+MONEY = re.compile(r'(\+?)€(\d{1,3}(?:,\d{3})+|\d+)((?:\.\d\d)?)(?:–€?(\d{1,3}(?:,\d{3})+|\d+))?')
 def loc_money(src, lang):
     if lang == 'en': return src
     def g(x): n = int(x.replace(',', '')); return '{:,}'.format(n).replace(',', '\u00a0') if n >= 10000 else str(n)
-    f = lambda m: m.group(1) + g(m.group(2)) + ('–' + g(m.group(3)) if m.group(3) else '') + '\u00a0€'
+    f = lambda m: m.group(1) + g(m.group(2)) + m.group(3).replace('.', ',') + ('–' + g(m.group(4)) if m.group(4) else '') + '\u00a0€'
     return ''.join(p if p.startswith('<') else MONEY.sub(f, p) for p in TAG.split(src))
 
 def build(extract=False):
@@ -228,6 +228,7 @@ def build(extract=False):
         jobs = ([(n, s, None, None) for n, s in sources.items() if n not in ('set.html', 'size.html')] + [('set-%s.html' % d['id'], sources['set.html'], d, None) for d in c['designs']] +
                 [('size-%s.html' % i, sources['size.html'], None, i) for i in c['packs']['all']['sizes']])
         for fname, raw, d, fid in jobs:
+            raw = re.sub(r'\{\{part:([\w-]+)\}\}', lambda mm: part(mm.group(1)), raw)   # shared pieces of a multi-page example, before translation
             m = re.match(r'<!--@(.*?)-->\s*', raw, re.S)
             meta = dict(re.findall(r'(\w+)="(.*?)"', m.group(1))) if m else {}
             bare, raw_only = meta.get('layout') == 'bare', meta.get('i18n') == 'off'   # example sites: own layout, text left as written
@@ -253,11 +254,13 @@ def build(extract=False):
                     .replace('{{bodyattr}}', ' data-set="%s"' % d['id'] if d else '').replace('{{seo}}', seo(fname, lang, title, desc, noindex, jsonld(fname, lang, c, t, d, title, desc, fid), d)))
             js = ''.join('<script src="js/%s.js"></script>' % j for j in meta.get('js', '').split() if j)
             if bare:
-                html = icons(head.replace('</head>', '<link rel="stylesheet" href="css/demo.css">\n</head>') + dbar.replace('{{demo.href}}', 'brief.html?type=%s&amp;ex=%s' % (meta.get('type', 'site'), meta.get('ex', ''))) +
-                             '<main id="main">' + body + '</main><script src="js/motion-core.js"></script><script src="js/demo.js"></script>\n</body>\n</html>\n')
+                html = icons(head.replace('</head>', '<link rel="stylesheet" href="css/demo.css">\n' + ''.join('<link rel="stylesheet" href="css/%s.css">\n' % q for q in meta.get('css', '').split()) + '</head>') + dbar.replace('{{demo.href}}', 'brief.html?type=%s&amp;ex=%s' % (meta.get('type', 'site'), meta.get('ex', ''))) +
+                             '<main id="main">' + body + '</main><script src="js/motion-core.js"></script><script src="js/demo.js"></script>' + js + '\n</body>\n</html>\n')
             else: html = icons(head + hdr.replace('{{langs}}', links) + '<main id="main">' + body + '</main>' + foot.replace('{{pagejs}}', js))
             soc = ''.join('<a class="link" href="%s" rel="me noopener">%s</a>' % (CFG[k], n) for k, n in (('instagram', 'Instagram'), ('tiktok', 'TikTok')) if CFG.get(k))
             html = html.replace('{{social}}', icons('<p class="note ftr-soc">{{i:at-sign}}%s</p>' % soc) if soc else '').replace('hello@pilk.studio', EMAIL)
+            html = html.replace('{{owner.initial}}', CFG.get('owner', ' ')[:1]).replace('{{owner}}', CFG.get('owner', '')) if CFG.get('owner') else re.sub(r'<section[^>]*data-owner.*?</section>', '', html, flags=re.S)
+            legal = ' · '.join(esc(CFG[k]) for k in ('company', 'regcode', 'phone') if CFG.get(k)); html = html.replace('{{legal}}', '<span>%s</span>' % legal if legal else '')
             if not CFG.get('demo', True): html = re.sub(r'<span data-demo>.*?</span>', '', html)
             if pre: html = html.replace('href="css/', 'href="../css/').replace('src="js/', 'src="../js/').replace('src="img/', 'src="../img/')
             (odir / fname).write_text(html); count += 1

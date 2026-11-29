@@ -1,0 +1,29 @@
+<!--@ title="Õiekiri flowers — example design by Pilk" desc="Example small-business site for a florist: build a bunch, see it and its price, and order it for today." layout="bare" i18n="off" robots="noindex" body="demo d-flo" type="site" ex="florist" -->
+<header class="dw fl-top"><a class="fl-logo" href="#main">õiekiri</a><nav><a href="#build">Build a bunch</a><a href="#ready">Ready ones</a><a href="#how">How it works</a></nav><a class="fl-order" href="#build">Order for today</a></header>
+<section class="dw fl-hero">
+  <div class="fl-scatter" aria-hidden="true"><span class="fs fs1" data-m="0"></span><span class="fs fs2" data-m="1"></span><span class="fs fs3" data-m="2"></span><span class="fs fs4" data-m="3"></span><span class="fs fs5" data-m="1"></span></div>
+  <svg class="fl-stick" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="flC" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1-148 0"/></defs><circle cx="100" cy="100" r="96" fill="#ffd166"/><text><textPath href="#flC">same day in Tallinn · order by two ·</textPath></text></svg>
+  <h1>flowers for<br>no reason<br>at all.</h1>
+  <p>Small seasonal bunches, wrapped in paper, at your door the same day. Build your own below or take one we made this morning.</p>
+  <a class="fl-cta" href="#build">Build a bunch {{i:arrow-right}}</a>
+</section>
+<section class="dw fl-build" id="build">
+  <div class="fl-prev"><svg id="flBouquet" viewBox="0 0 360 420" aria-hidden="true"></svg><p class="fl-card" id="flCard">for you</p></div>
+  <form class="df fl-form" novalidate>
+    <h2>Build a bunch</h2>
+    <fieldset><legend>Mood</legend><div class="fl-moods"><label><input type="radio" name="mood" value="0" checked><i style="--a:#ffd166;--b:#ff8a3d"></i>Sunny</label><label><input type="radio" name="mood" value="1"><i style="--a:#ff8fb1;--b:#ff4f8b"></i>Blush</label><label><input type="radio" name="mood" value="2"><i style="--a:#ffffff;--b:#b9a3ff"></i>Meadow</label><label><input type="radio" name="mood" value="3"><i style="--a:#7a1f4a;--b:#3d2a6b"></i>Moody</label></div></fieldset>
+    <fieldset><legend>Size</legend><div class="fl-sizes"><label><input type="radio" name="size" value="5" data-p="29">Small<b>€29</b></label><label><input type="radio" name="size" value="8" data-p="45" checked>Medium<b>€45</b></label><label><input type="radio" name="size" value="11" data-p="69">Large<b>€69</b></label></div></fieldset>
+    <label>Words on the card<input name="card" maxlength="40" placeholder="for you" id="flMsg"></label>
+    <div class="fl-2"><label>Your phone<input name="phone" type="tel" required autocomplete="tel"></label><label>Delivery<select name="slot"><option>Today 14–17</option><option>Today 17–20</option><option>Tomorrow 10–13</option></select></label></div>
+    <label>Address<input name="address" required autocomplete="street-address" placeholder="Street, house, flat"></label>
+    <p class="fl-tot">Total with delivery <b id="flTot">€52</b></p>
+    <button type="submit">Order this bunch {{i:arrow-right}}</button><p class="fl-pay">Pay the courier by card, or by invoice for companies.</p>
+  </form>
+</section>
+<section class="dw fl-ready" id="ready"><h2>Made this morning</h2>
+  <ul id="flReady"></ul></section>
+<section class="dw fl-how" id="how"><ul><li>{{I:truck}}<b>Same day</b><span>Order by two, it arrives by eight. Delivery in Tallinn is €7.</span></li><li>{{I:flower-2}}<b>Seasonal only</b><span>What grows in Estonia this month, plus a few things that travel well.</span></li><li>{{I:heart-handshake}}<b>Three-day promise</b><span>If it wilts sooner, send us a photo and we bring a new one.</span></li></ul></section>
+<section class="dw lx" id="know"><h2>Before you order</h2>
+  <div class="lx-two"><ul class="lx-facts"><li>{{i:flower-2}}<b>Flowers of the week</b><span>We buy what is best on Monday, so bunches change. The colours you pick stay.</span></li><li>{{i:map-pin}}<b>All of Tallinn, €7</b><span>Viimsi and Maardu for €12. Free if you collect from Vabriku 13.</span></li><li>{{i:clock}}<b>Order by 14:00</b><span>It arrives the same day between 16 and 20.</span></li><li>{{i:heart}}<b>The card is written by hand</b><span>Up to 200 characters, in any language.</span></li></ul>
+    <div><details open><summary>What if nobody is home?</summary><p>The courier calls the receiver, then you. If neither answers, the bunch comes back to the shop and waits in water until tomorrow.</p></details><details><summary>Can it be a surprise?</summary><p>Yes. We do not say who sent it unless the card does.</p></details><details><summary>How long will it last?</summary><p>Seven days at least, with the little bag of flower food in the wrap. If it wilts sooner, send a photo and we send a new one.</p></details><details><summary>Do you do weddings?</summary><p>Up to forty guests. Write to tere@oiekiri.example two months before, and we will meet at the shop.</p></details></div></div></section>
+<footer class="dw fl-foot"><p class="fl-logo">õiekiri</p><p>{{i:map-pin}}Vabriku 13, Tallinn · every day 9–20</p><p><a href="#main">Instagram</a> · <a href="#main">TikTok</a></p></footer>

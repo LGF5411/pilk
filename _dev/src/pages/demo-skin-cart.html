@@ -1,0 +1,8 @@
+<!--@ title="Bag — udu. Example shop by Pilk" desc="Example: a shopping bag with quantities, a free-delivery bar and an honest note about checkout." layout="bare" robots="noindex" body="demo d-udu" type="shop" ex="skin" css="ex-skin" js="ex-skin-i18n ex-skin" -->
+{{part:skin-head}}
+<section class="u-sec u-page" data-tone="butter"><p class="u-k">Bag</p><h1 class="u-h1">your bag.</h1>
+  <div class="u-cart"><div><ul class="u-lines" id="cLines"></ul><p class="u-none" id="cEmpty" hidden>Nothing here yet. <a class="u-link" href="demo-skin.html#routine">Find a routine</a> or <a class="u-link" href="demo-skin-shop.html">see all eight</a>.</p></div>
+    <aside class="u-tot" id="cTot"><div class="u-free"><p id="cFree"></p><i><em id="cFreeB"></em></i></div>
+      <dl><div><dt>Products</dt><dd id="cSub"></dd></div><div><dt>{{i:truck}}Delivery</dt><dd id="cDel"></dd></div><div class="t"><dt>Total, VAT included</dt><dd id="cSum"></dd></div></dl>
+      <button class="u-btn" type="button" id="cGo">Checkout {{i:arrow-right}}</button><p class="u-note" id="cMsg" hidden>{{i:lock}}<span>This is an example shop, so nothing is ordered. On a real one, this button opens Shopify’s checkout with card, bank link and parcel-machine delivery.</span></p></aside></div></section>
+{{part:skin-foot}}

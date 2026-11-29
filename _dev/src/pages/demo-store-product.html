@@ -1,0 +1,12 @@
+<!--@ title="A product — KÕIK. Example shop by Pilk" desc="Example: a product page with price, stock in each store, delivery dates and a specification table." layout="bare" i18n="off" robots="noindex" body="demo d-kk" type="shop" ex="store" css="ex-store" js="ex-store" -->
+{{part:shop-head}}
+<section class="g-sec g-page"><p class="g-crumb"><a href="demo-store.html">Home</a> / <a id="pCatL" href="demo-store-cat.html">Kitchen</a> / <span id="pCr"></span></p>
+  <div class="g-pd"><div class="g-pd-img" id="pImg"></div>
+    <div class="g-pd-t"><p class="g-brand" id="pBrand"></p><h1 id="pName"></h1><p class="g-code" id="pCode"></p><ul class="g-pts" id="pPts"></ul></div>
+    <aside class="g-buy"><p class="g-price"><b id="pPrice"></b><s id="pOld"></s><em id="pOff"></em></p><p class="g-inst" id="pInst"></p>
+      <div class="g-row"><div class="g-qty"><button type="button" id="pMinus" aria-label="One less">{{i:minus}}</button><output id="pQty">1</output><button type="button" id="pPlus" aria-label="One more">{{i:plus}}</button></div><button class="g-btn" type="button" id="pAdd">{{i:shopping-cart}}Add to cart</button></div>
+      <button class="g-save" type="button" id="pFav">{{i:heart}}<span>Save for later</span></button>
+      <ul class="g-del"><li>{{i:store}}<span><b>Pick up today</b><small id="pPick"></small></span><em>free</em></li><li>{{i:package}}<span><b>Parcel machine</b><small id="pPm"></small></span><em id="pPmP"></em></li><li>{{i:truck}}<span><b>Courier to your door</b><small id="pCo"></small></span><em id="pCoP"></em></li></ul></aside></div></section>
+<section class="g-sec"><div class="g-hdg"><h2>Specifications</h2></div><table class="g-spec" id="pSpec"></table></section>
+<section class="g-sec"><div class="g-hdg"><h2>Bought together</h2></div><div class="g-grid" id="pMore"></div></section>
+{{part:shop-foot}}

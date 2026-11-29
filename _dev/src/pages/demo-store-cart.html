@@ -1,0 +1,9 @@
+<!--@ title="Cart — KÕIK. Example shop by Pilk" desc="Example: a cart with delivery choice, a promo code and a clear total." layout="bare" i18n="off" robots="noindex" body="demo d-kk" type="shop" ex="store" css="ex-store" js="ex-store" -->
+{{part:shop-head}}
+<section class="g-sec g-page"><p class="g-crumb"><a href="demo-store.html">Home</a> / <span>Cart</span></p><h1>Cart</h1>
+  <div class="g-cart"><div><ul class="g-lines" id="cLines"></ul><p class="g-none" id="cEmpty" hidden>Your cart is empty. <a href="demo-store-cat.html?sale=1">See the Black Week offers</a></p></div>
+    <aside class="g-tot" id="cTot"><fieldset><legend>Delivery</legend><label><input type="radio" name="del" value="0" checked><span>{{i:store}}Pick up in a store<em>free</em></span></label><label><input type="radio" name="del" value="2.99"><span>{{i:package}}Parcel machine<em id="cPm">€2.99</em></span></label><label><input type="radio" name="del" value="5.99"><span>{{i:truck}}Courier<em id="cCo">€5.99</em></span></label></fieldset>
+      <form class="g-promo" id="cPromo"><label>{{i:tag}}Promo code<input name="code" placeholder="TERE10" autocomplete="off"></label><button type="submit">Apply</button><p id="cPromoM" role="status"></p></form>
+      <dl><div><dt>Products</dt><dd id="cSub"></dd></div><div id="cOffR" hidden><dt>Promo code</dt><dd id="cOff"></dd></div><div><dt>Delivery</dt><dd id="cDel"></dd></div><div class="t"><dt>Total, VAT included</dt><dd id="cSum"></dd></div></dl>
+      <button class="g-btn" type="button" id="cGo">Go to checkout {{i:chevron-right}}</button><p class="g-note" id="cMsg" hidden>{{i:lock}}<span>This is an example shop, so nothing is ordered. On a real one, this button opens Shopify’s checkout with card, bank link and delivery.</span></p></aside></div></section>
+{{part:shop-foot}}

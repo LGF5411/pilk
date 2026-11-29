@@ -1,0 +1,15 @@
+<!--@ title="Book a repair — Kord. Example site by Pilk" desc="Example: a repair booking with drop-off or courier, the problem already filled in, and what to bring." layout="bare" i18n="off" robots="noindex" body="demo d-pc" type="site" ex="pc" css="ex-pc" js="ex-pc" -->
+{{part:pc-head}}
+<section class="p-sec p-page"><p class="p-k">Book a repair</p><h1>Two minutes now, a diagnosis tomorrow.</h1>
+  <div class="p-bk"><form class="df p-form p-wide" novalidate>
+      <fieldset class="p-opt w"><legend>How it gets to us</legend><label><input type="radio" name="how" value="drop" checked><span>{{i:store}}I bring it in<em>free</em></span></label><label><input type="radio" name="how" value="courier"><span>{{i:truck}}Courier collects it<em>€9, Tallinn</em></span></label></fieldset>
+      <label>Device<select name="dev"><option>Laptop</option><option>Desktop</option><option>Mac</option><option>All-in-one</option></select></label><label>Brand and model, if you know<input name="model" placeholder="Lenovo ThinkPad T14"></label>
+      <label class="w">What is wrong<textarea name="what" id="kWhat" rows="3" required placeholder="It switches off after ten minutes of video calls"></textarea></label>
+      <label>Your name<input name="name" required autocomplete="name"></label><label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+      <label>Day<input name="day" type="date" required></label><label>Time<select name="time"><option>9–12</option><option>12–15</option><option>15–18</option></select></label>
+      <label class="w p-addr" id="kAddr" hidden>Address for the courier<input name="addr" autocomplete="street-address"></label>
+      <button type="submit" class="p-btn">Book {{i:arrow-right}}</button><p class="p-small w">You get a text message when the diagnosis is ready. Nothing is charged until you agree to a price.</p></form>
+    <aside class="p-side"><h2>Bring with you</h2><ul><li>{{i:cable}}The charger</li><li>{{i:lock}}A password, or set a temporary one</li><li>{{i:database}}Nothing else: no bag, no mouse</li></ul>
+      <h2>Where</h2><ul><li>{{i:map-pin}}Telliskivi 60, door B, ground floor</li><li>{{i:clock}}Mon–Fri 9–18 · Sat 10–14</li><li>{{i:phone}}+372 5550 0177</li></ul>
+      <svg class="p-map" viewBox="0 0 320 180" role="img" aria-label="Map: Kord is in the Telliskivi quarter"><path d="M0 60H320M0 130H320M70 0V180M190 0V180M270 0V180"/><rect x="82" y="72" width="96" height="46"/><rect x="202" y="72" width="56" height="46"/><rect x="82" y="142" width="96" height="38"/><circle cx="150" cy="95" r="8"/><circle class="pg" cx="150" cy="95" r="16"/><text x="150" y="68">KORD</text></svg></aside></div></section>
+{{part:pc-foot}}

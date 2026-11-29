@@ -1,0 +1,20 @@
+<!--@ title="A home at Kalda 12. Example site by Pilk" desc="Example: one home with its drawn plan, room sizes, price and a monthly payment calculator." layout="bare" i18n="off" robots="noindex" body="demo d-kal" type="site" ex="estate" css="ex-estate" js="ex-estate" -->
+{{part:estate-nav}}
+<div class="k-body">
+<section class="k-sec k-page"><p class="k-crumb"><a href="demo-estate-homes.html">{{i:arrow-left}}All homes</a></p>
+  <div class="k-hgrid"><div><p class="k-k" id="hK">Floor 2 · Home A</p><h1 class="k-h1" id="hT">Three rooms, 74.2 m²</h1><p class="k-lead" id="hLead"></p>
+      <svg class="k-plan" id="hPlan" role="img" aria-label="Plan of the home"></svg>
+      <p class="k-note">{{i:compass}}North is up. Sizes come from the building drawings; small changes are possible.</p>
+      <h2 class="k-h3">Rooms</h2><ul class="k-rooms" id="hRooms"></ul></div>
+    <aside class="k-buy"><p class="k-st" id="hSt">Free</p><p class="k-price" id="hPrice">€259,000</p><p class="k-per" id="hPer"></p>
+      <dl class="k-dl"><div><dt>{{i:ruler}}Area</dt><dd id="hArea"></dd></div><div><dt>{{i:bed-double}}Rooms</dt><dd id="hRm"></dd></div><div><dt>{{i:layers}}Floor</dt><dd id="hFl"></dd></div><div><dt>{{i:sun}}Balcony</dt><dd id="hBal"></dd></div><div><dt>{{i:package}}Storage room</dt><dd>in the price</dd></div><div><dt>{{i:square-parking}}Parking</dt><dd>+ €9,000</dd></div></dl>
+      <a class="k-btn" href="demo-estate-viewing.html" id="hBook">Book a viewing {{i:arrow-right}}</a><p class="k-gone" id="hGone" hidden>This home is sold. <a href="demo-estate-homes.html">See the free ones</a></p>
+      <div class="k-calc"><h2 class="k-h3">{{i:calculator}}Monthly payment</h2>
+        <label>Your own money <output id="cDownO"></output><input type="range" id="cDown" min="10" max="50" step="5" value="20"></label>
+        <label>Loan length <output id="cYrsO"></output><input type="range" id="cYrs" min="10" max="30" step="1" value="25"></label>
+        <label>Interest, % a year <output id="cRateO"></output><input type="range" id="cRate" min="2" max="6" step="0.1" value="3.9"></label>
+        <p class="k-month"><b id="cMonth"></b><span>a month</span></p><p class="k-small" id="cLoan"></p><p class="k-small">An example, not an offer. Your bank names the real rate.</p></div></aside></div>
+  <nav class="k-pn" aria-label="Other homes"><a id="hPrev" href="#">{{i:arrow-left}}<span></span></a><a id="hNext" href="#"><span></span>{{i:arrow-right}}</a></nav>
+</section>
+{{part:estate-foot}}
+</div>

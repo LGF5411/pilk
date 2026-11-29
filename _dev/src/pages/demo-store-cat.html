@@ -1,0 +1,12 @@
+<!--@ title="Products — KÕIK. Example shop by Pilk" desc="Example: a category page with filters by price, brand and stock, sorting, and a grid or list view." layout="bare" i18n="off" robots="noindex" body="demo d-kk" type="shop" ex="store" css="ex-store" js="ex-store" -->
+{{part:shop-head}}
+<section class="g-sec g-page"><p class="g-crumb"><a href="demo-store.html">Home</a> / <span id="gCrumb">All products</span></p><h1 id="gTitle">All products</h1>
+  <div class="g-cat"><aside class="g-filt" id="gFilt"><fieldset><legend>Department</legend><div id="fDep"></div></fieldset>
+      <fieldset><legend>{{i:tag}}Price up to <output id="fMaxO">€200</output></legend><input type="range" id="fMax" min="20" max="200" step="10" value="200" aria-label="Highest price"></fieldset>
+      <fieldset><legend>Brand</legend><div id="fBrand"></div></fieldset>
+      <fieldset><legend>Show only</legend><label><input type="checkbox" id="fSale"> On sale</label><label><input type="checkbox" id="fStock"> In stock today</label><label><input type="checkbox" id="fFav"> Saved</label></fieldset>
+      <button type="button" class="g-reset" id="fReset">{{i:x}}Clear filters</button></aside>
+    <div><div class="g-tb"><p id="gCnt" aria-live="polite"></p><label>Sort<select id="gSort"><option value="">Most bought</option><option value="up">Price, low first</option><option value="down">Price, high first</option><option value="off">Biggest discount</option></select></label>
+        <div class="g-view" role="group" aria-label="View"><button type="button" aria-pressed="true" data-v="grid" aria-label="Grid">{{i:layout-grid}}</button><button type="button" aria-pressed="false" data-v="list" aria-label="List">{{i:list}}</button></div></div>
+      <div class="g-grid g-grid-3" id="gList"></div><p class="g-none" id="gNone" hidden>No products match. <button type="button" id="gNoneR">Clear the filters</button></p></div></div></section>
+{{part:shop-foot}}

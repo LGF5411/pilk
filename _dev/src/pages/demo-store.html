@@ -1,0 +1,15 @@
+<!--@ title="KÕIK — everything for the home. Example shop by Pilk" desc="Example online shop with a large catalogue: campaign banners, deals of the day with a countdown, departments, search with suggestions." layout="bare" i18n="off" robots="noindex" body="demo d-kk" type="shop" ex="store" css="ex-store" js="ex-store" -->
+{{part:shop-head}}
+<section class="g-top"><div class="g-slides" id="gSl" aria-roledescription="carousel" aria-label="Campaigns">
+    <a class="g-slide s1 is-on" href="demo-store-cat.html?sale=1"><small>Black Week · until Sunday</small><b>Up to −40% on the things you put off buying.</b><span>See all offers {{i:chevron-right}}</span><i aria-hidden="true">−40%</i></a>
+    <a class="g-slide s2" href="demo-store-cat.html?c=kitchen"><small>Kitchen weeks</small><b>A better morning starts with a kettle from €39.99.</b><span>Shop kitchen {{i:chevron-right}}</span><i aria-hidden="true">€39.99</i></a>
+    <a class="g-slide s3" href="demo-store-info.html"><small>Delivery</small><b>Order by 15:00, pick it up from a store in two hours.</b><span>How delivery works {{i:chevron-right}}</span><i aria-hidden="true">2 h</i></a>
+    <div class="g-dots" id="gDots"><button type="button" aria-label="Campaign 1" class="is-on"></button><button type="button" aria-label="Campaign 2"></button><button type="button" aria-label="Campaign 3"></button></div></div>
+  <div class="g-side"><a href="demo-store-cat.html?c=tech" class="a"><small>Electronics</small><b>Headphones<br>from €79.90</b></a><a href="demo-store-cat.html?c=sport" class="b"><small>New season</small><b>Bags and running<br>shoes are in</b></a></div></section>
+<ul class="g-usp"><li>{{i:truck}}<b>Free delivery</b>from €49</li><li>{{i:store}}<b>Pick-up in 2 hours</b>in three cities</li><li>{{i:rotate-ccw}}<b>30 days</b>to return</li><li>{{i:shield-check}}<b>2-year warranty</b>on everything</li></ul>
+<section class="g-sec"><div class="g-hdg"><h2>{{i:zap}}Deals of the day</h2><p class="g-cd">{{i:clock}}Ends in <b id="gCd">00:00:00</b></p></div><div class="g-grid" id="gDeals"></div></section>
+<section class="g-sec"><div class="g-hdg"><h2>Departments</h2></div>
+  <div class="g-deps"><a href="demo-store-cat.html?c=kitchen">{{I:utensils-crossed}}<b>Kitchen</b><span>3,100 products</span></a><a href="demo-store-cat.html?c=home">{{I:sofa}}<b>Home</b><span>4,600 products</span></a><a href="demo-store-cat.html?c=tech">{{I:tv}}<b>Electronics</b><span>2,400 products</span></a><a href="demo-store-cat.html?c=sport">{{I:dumbbell}}<b>Sport and travel</b><span>1,900 products</span></a></div></section>
+<section class="g-sec"><div class="g-hdg"><h2>Bought most this week</h2><a href="demo-store-cat.html">All products {{i:chevron-right}}</a></div><div class="g-grid" id="gTop"></div></section>
+<section class="g-sec g-strip"><a href="demo-store-account.html"><small>KÕIK account</small><b>Sign in and every order collects 2% back.</b><span>Sign in {{i:chevron-right}}</span></a><a href="demo-store-info.html#pay"><small>Payment</small><b>Split anything over €100 into three payments, no interest.</b><span>How it works {{i:chevron-right}}</span></a></section>
+{{part:shop-foot}}

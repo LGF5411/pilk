@@ -1,0 +1,11 @@
+<!--@ title="Account — KÕIK. Example shop by Pilk" desc="Example: sign-in and a customer account with orders, their status and the money collected back." layout="bare" i18n="off" robots="noindex" body="demo d-kk" type="shop" ex="store" css="ex-store" js="ex-store" -->
+{{part:shop-head}}
+<section class="g-sec g-page"><p class="g-crumb"><a href="demo-store.html">Home</a> / <span>Account</span></p>
+  <div id="aOut" class="g-login"><h1>Sign in</h1><form id="aForm" novalidate><label>E-mail<input type="email" name="email" required autocomplete="email"></label><label>Password<input type="password" name="pw" required autocomplete="current-password"></label><button class="g-btn" type="submit">Sign in</button>
+      <p class="g-note">{{i:lock}}<span>An example: any e-mail and password open a made-up account. On a real shop, sign-in is handled by Shopify.</span></p></form>
+    <ul class="g-why"><li>{{i:percent}}2% of every order comes back as store money</li><li>{{i:package}}See where each order is</li><li>{{i:rotate-ccw}}Start a return in two taps</li></ul></div>
+  <div id="aIn" hidden><h1>Hello, <span id="aName"></span></h1>
+    <ul class="g-usp g-acc-n"><li>{{i:banknote}}<b>€7.40</b>store money</li><li>{{i:package}}<b>1 order</b>on its way</li><li>{{i:heart}}<b id="aFav">0</b>saved products</li></ul>
+    <h2>Orders</h2><table class="g-spec g-ord"><thead><tr><th>Order</th><th>Date</th><th>Status</th><th>Sum</th></tr></thead><tbody><tr><td>#48213</td><td>24 Nov 2026</td><td><b class="go">{{i:truck}}With the courier, arrives tomorrow</b></td><td>€189.00</td></tr><tr><td>#47650</td><td>3 Oct 2026</td><td><b>{{i:check}}Picked up, Tallinn Ülemiste</b></td><td>€64.80</td></tr><tr><td>#46102</td><td>18 Aug 2026</td><td><b>{{i:rotate-ccw}}Returned, money sent back</b></td><td>€34.90</td></tr></tbody></table>
+    <button class="g-save" type="button" id="aBye">{{i:log-out}}<span>Sign out</span></button></div></section>
+{{part:shop-foot}}

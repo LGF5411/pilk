@@ -1,0 +1,11 @@
+<!--@ title="Account — udu. Example shop by Pilk" desc="Example: sign-in and a customer account with orders, a saved routine and an address." layout="bare" robots="noindex" body="demo d-udu" type="shop" ex="skin" css="ex-skin" js="ex-skin-i18n ex-skin" -->
+{{part:skin-head}}
+<section class="u-sec u-page" data-tone="lilac"><p class="u-k">Account</p>
+  <div id="aOut" class="u-login"><h1 class="u-h1">hello again.</h1><p class="u-lead">Sign in to see your orders and reorder your routine in one tap.</p>
+    <form id="aForm" novalidate><label>E-mail<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label><label>Password<input type="password" name="pw" required autocomplete="current-password"></label><button class="u-btn" type="submit">Sign in {{i:arrow-right}}</button>
+      <p class="u-note">{{i:lock}}<span>An example: any e-mail and password open a made-up account. On a real shop, sign-in is handled by Shopify.</span></p></form></div>
+  <div id="aIn" hidden><h1 class="u-h1">hello, <span id="aName">friend</span>.</h1>
+    <div class="u-acc"><section><h2 class="u-h3">{{i:package}}Orders</h2><ul class="u-ord"><li><span>#1042 · 14 November</span><b>On its way</b><em>€67.50</em></li><li><span>#1019 · 2 September</span><b>Delivered</b><em>€52.00</em></li><li><span>#0987 · 11 June</span><b>Delivered</b><em>€27.00</em></li></ul></section>
+      <section><h2 class="u-h3">{{i:heart}}My routine</h2><ol class="u-set u-set-s" id="aSet"></ol><button class="u-btn" type="button" id="aRe">Reorder all four {{i:arrow-right}}</button></section>
+      <section><h2 class="u-h3">{{i:map-pin}}Delivery</h2><p>Omniva parcel machine<br>Tartu Kvartali keskus</p><p class="u-note">{{i:mail}}<span>Order updates go to <b id="aMail"></b></span></p><button class="u-link" type="button" id="aBye">{{i:log-out}}Sign out</button></section></div></div></section>
+{{part:skin-foot}}

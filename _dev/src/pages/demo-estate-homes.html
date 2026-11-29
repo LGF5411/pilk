@@ -1,0 +1,19 @@
+<!--@ title="All homes — Kalda 12. Example site by Pilk" desc="Example: twelve homes with filters by rooms, floor, price and status." layout="bare" i18n="off" robots="noindex" body="demo d-kal" type="site" ex="estate" css="ex-estate" js="ex-estate" -->
+{{part:estate-nav}}
+<div class="k-body">
+<section class="k-sec k-page"><p class="k-k">02 · Homes</p><h1 class="k-h1">Twelve homes. <span id="kFree">8</span> still free.</h1>
+  <form class="k-filter" id="kFilter" onsubmit="return false">
+    <fieldset><legend>{{i:bed-double}}Rooms</legend><span class="k-seg" data-k="rooms"><button type="button" aria-pressed="true" data-v="">Any</button><button type="button" aria-pressed="false" data-v="2">2</button><button type="button" aria-pressed="false" data-v="3">3</button><button type="button" aria-pressed="false" data-v="4">4</button></span></fieldset>
+    <fieldset><legend>{{i:layers}}Floor</legend><span class="k-seg" data-k="floor"><button type="button" aria-pressed="true" data-v="">Any</button><button type="button" aria-pressed="false" data-v="2">2</button><button type="button" aria-pressed="false" data-v="3">3</button><button type="button" aria-pressed="false" data-v="4">4</button></span></fieldset>
+    <label class="k-rng">{{i:euro}}Up to <output id="kMaxO">€398,000</output><input type="range" id="kMax" min="190" max="400" step="10" value="400" aria-label="Highest price, thousand euro"></label>
+    <label class="k-chk"><input type="checkbox" id="kOnly"> Only free</label>
+    <label class="k-sort">Sort<select id="kSort"><option value="id">By floor</option><option value="up">Price, low first</option><option value="down">Price, high first</option><option value="area">Largest first</option></select></label>
+  </form>
+  <p class="k-count" id="kCount" aria-live="polite"></p>
+  <div class="k-lhead" aria-hidden="true"><span></span><span>Home</span><span>{{i:bed-double}}Rooms</span><span>{{i:ruler}}Area</span><span>{{i:sun}}Balcony</span><span>{{i:euro}}Price</span><span>{{i:key}}Status</span><span></span></div>
+  <div class="k-list" id="kList"></div>
+  <p class="k-empty" id="kEmpty" hidden>No home fits these filters. <button type="button" id="kReset">Show all twelve</button></p>
+</section>
+<section class="k-sec k-end"><h2>Not sure which one?</h2><p>Come to the show flat. We put the plans on the table and walk through them with you.</p><a class="k-btn" href="demo-estate-viewing.html">Book a viewing {{i:arrow-right}}</a></section>
+{{part:estate-foot}}
+</div>

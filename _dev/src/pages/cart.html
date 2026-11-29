@@ -34,12 +34,11 @@
     </fieldset>
     <fieldset class="opts" style="margin-bottom:22px"><legend class="h3" style="margin-bottom:10px">Payment</legend>
       <label class="opt-row"><input type="radio" name="pay" value="invoice" checked><span><b>{{i:receipt}}Invoice</b><small>Pay within 14 days. Files are available right away.</small></span><span></span></label>
-      <label class="opt-row"><input type="radio" name="pay" value="card"><span><b>{{i:credit-card}}Card</b><small>A demo step: no card is asked for and nothing is charged.</small></span><span></span></label>
     </fieldset>
     <div class="field"><label class="chk"><input type="checkbox" id="cTerms" required data-msg="Please accept the licence to continue.">I accept the licence: one brand, no reselling of templates</label><p class="err" hidden></p></div>
     <div class="step-nav"><button class="btn" type="submit">Place order {{i:arrow-right}}</button><button class="link" type="button" id="backCart">Back to cart</button></div>
   </form>
-  <aside class="sum" aria-label="Order summary"><h2>Order</h2><dl class="totals" id="totals2"></dl><p class="pay-note">{{i:info}}This is a demo store. No order is created and no money moves.</p></aside>
+  <aside class="sum" aria-label="Order summary"><h2>Order</h2><dl class="totals" id="totals2"></dl><p class="pay-note">{{i:info}}<span>No card is needed here: you get an invoice by e-mail.</span><span data-demo> This is a demo store. No order is created and no money moves.</span></p></aside>
 </section>
 <section class="wrap" id="doneView" hidden>
   <div class="done">

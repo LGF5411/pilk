@@ -1,0 +1,12 @@
+<!--@ title="Book a viewing — Kalda 12. Example site by Pilk" desc="Example: a short viewing form with the home already chosen, opening hours and the way there." layout="bare" i18n="off" robots="noindex" body="demo d-kal" type="site" ex="estate" css="ex-estate" js="ex-estate" -->
+{{part:estate-nav}}
+<div class="k-body">
+<section class="k-sec k-page"><p class="k-k">Viewing</p><h1 class="k-h1">See it before it exists.</h1>
+  <div class="k-vw"><form class="df k-form" novalidate><label>Name<input name="name" required autocomplete="name"></label><label>Phone<input name="phone" type="tel" required autocomplete="tel"></label><label>E-mail, if you want the plans as a PDF<input name="email" type="email" autocomplete="email"></label>
+      <label>Home you want to see<select name="home" id="vHome"><option value="">Not sure yet</option></select></label>
+      <fieldset class="k-days"><legend>When</legend><label><input type="radio" name="day" value="sat11" checked><span>Saturday<b>11:00</b></span></label><label><input type="radio" name="day" value="sat14"><span>Saturday<b>14:00</b></span></label><label><input type="radio" name="day" value="sun12"><span>Sunday<b>12:00</b></span></label><label><input type="radio" name="day" value="call"><span>A weekday<b>call me</b></span></label></fieldset>
+      <button type="submit" class="k-btn">Book the viewing {{i:arrow-right}}</button><p class="k-small">We call back the same day to confirm. No newsletter, no follow-up calls after that.</p></form>
+    <aside class="k-vinfo"><h2 class="k-h3">The show flat</h2><p>{{i:map-pin}}Kalda tee 12, ground floor, door from the yard</p><p>{{i:clock}}Sat–Sun 11–16, weekdays by appointment</p><p>{{i:bus}}Bus 1A or 34A to “Kalda”, then 180 m</p><p>{{i:square-parking}}Park in the yard, the gate is open on viewing days</p><p>{{i:phone}}+372 5550 0190 · Liis</p>
+      <h2 class="k-h3">What you will see</h2><p>The real oak floor and windows, one finished bathroom, the plans of all twelve homes on the table, and the view from floor four on a screen. It takes about 40 minutes.</p></aside></div></section>
+{{part:estate-foot}}
+</div>

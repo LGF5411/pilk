@@ -1,14 +1,24 @@
-<!--@ title="Merehääl festival — example design by Pilk" desc="Example landing page for a concert: a poster with a countdown, a schedule and tickets." layout="bare" i18n="off" robots="noindex" body="demo d-con" type="landing" ex="concert" -->
+<!--@ title="Merehääl festival — example design by Pilk" desc="Example landing page for a concert: a poster with a countdown, a line-up and tickets." layout="bare" i18n="off" robots="noindex" body="demo d-con" type="landing" ex="concert" -->
+<header class="cn-top"><a class="cn-logo" href="#main">Merehääl</a><nav><a href="#lineup">Line-up</a><a href="#days">Schedule</a><a href="#way">Getting there</a></nav><a class="cn-tbtn" href="#tickets">Tickets</a></header>
 <section class="cn-hero">
-  <svg class="cn-waves" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80Q150 20 300 80T600 80T900 80T1200 80"/><path d="M0 150Q150 90 300 150T600 150T900 150T1200 150"/><path d="M0 220Q150 160 300 220T600 220T900 220T1200 220"/></svg>
-  <div class="dw"><p class="cn-date">{{i:calendar-days}}12–14 June · Noblessner, Tallinn</p><h1>Live by<br>the sea</h1>
-    <p class="cn-count"><b id="cnDays">0</b><span>days to go</span><a href="#tickets">Get tickets {{i:arrow-right}}</a></p></div>
+  <img class="cn-photo" src="img/photo-concert.jpg" width="1376" height="768" alt="" fetchpriority="high">
+  <svg class="cn-waves" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80Q150 20 300 80T600 80T900 80T1200 80"/><path d="M0 150Q150 90 300 150T600 150T900 150T1200 150"/></svg>
+  <div class="cn-hc"><p class="cn-date">{{i:calendar-days}}12–14 June · Noblessner, Tallinn</p><h1>Live by<br>the sea</h1>
+    <p class="cn-count"><b id="cnDays">0</b><span>days to go</span></p><a class="cn-go" href="#tickets">Get tickets {{i:arrow-right}}</a></div>
 </section>
-<section class="dw cn-sched"><h2>Who plays when</h2>
+<section class="dw cn-line" id="lineup"><p class="cn-k">Three days, one pier</p>
+  <ul><li class="l1" data-reveal>Tuulepesa</li><li class="l1" data-reveal>Põhjatäht</li><li class="l2" data-reveal>Meri Kutsub <i>✦</i> Soolane <i>✦</i> Rand &amp; Co</li><li class="l3" data-reveal>Kajakas <i>✦</i> Vaikne Vesi <i>✦</i> Koorilaul <i>✦</i> Laste hommik</li></ul></section>
+<section class="dw cn-sched" id="days"><h2>Who plays when</h2>
   <div class="cn-tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-d="0">Friday</button><button type="button" role="tab" aria-selected="false" data-d="1">Saturday</button><button type="button" role="tab" aria-selected="false" data-d="2">Sunday</button></div>
-  <ul class="cn-list" id="cnList"></ul>
-</section>
+  <ul class="cn-list" id="cnList"></ul></section>
 <section class="dw cn-tix" id="tickets"><h2>Tickets</h2>
-  <ul><li data-reveal><b>One day</b><span>any day, all stages</span><em>€29</em></li><li data-reveal><b>Weekend</b><span>three days, one wristband</span><em>€69</em></li><li data-reveal><b>Family</b><span>two adults, up to three children</span><em>€119</em></li></ul>
-  <p>{{i:ticket}}Children under seven come in free. Wristbands are picked up at the gate.</p></section>
-<footer class="dw cn-foot"><p>{{i:map-pin}}Tram 2 to Noblessner, five minutes on foot.</p><p>Gates open at 16. Bring a jumper: it is the sea.</p></footer>
+  <ul id="cnTix"><li data-p="29"><b>One day</b><span>any day, all stages</span><em>€29</em><div class="cn-q"><button type="button" aria-label="One less">{{i:minus}}</button><output>0</output><button type="button" aria-label="One more">{{i:plus}}</button></div></li>
+    <li data-p="69"><b>Weekend</b><span>three days, one wristband</span><em>€69</em><div class="cn-q"><button type="button" aria-label="One less">{{i:minus}}</button><output>1</output><button type="button" aria-label="One more">{{i:plus}}</button></div></li>
+    <li data-p="119"><b>Family</b><span>two adults, up to three children</span><em>€119</em><div class="cn-q"><button type="button" aria-label="One less">{{i:minus}}</button><output>0</output><button type="button" aria-label="One more">{{i:plus}}</button></div></li></ul>
+  <div class="cn-sum"><p>{{i:ticket}}Children under seven come in free.</p><p class="cn-tot">Total <b id="cnTot">€69</b></p><button type="button" id="cnBuy">Go to checkout {{i:arrow-right}}</button></div><p class="cn-msg" id="cnMsg" aria-live="polite"></p></section>
+<section class="dw cn-way" id="way"><h2>Getting there</h2>
+  <ul><li data-reveal>{{I:train-front}}<b>Tram 2</b><span>to Noblessner, then five minutes on foot along the water.</span></li><li data-reveal data-delay="80">{{I:bike}}<b>By bike</b><span>Guarded bike park at the north gate, free for ticket holders.</span></li><li data-reveal data-delay="160">{{I:car-front}}<b>By car</b><span>Please don’t. The harbour car park closes at 18 on all three days.</span></li></ul></section>
+<section class="dw cn-faq"><h2>Questions</h2>
+  <details><summary>What if it rains?</summary><p>We play. The main stage has a roof, and ponchos are free at the gate.</p></details>
+  <details><summary>Can I leave and come back?</summary><p>Yes, as many times as you like. Your wristband is your ticket.</p></details></section>
+<footer class="dw cn-foot"><p class="cn-logo">Merehääl</p><p>Gates open at 16. Bring a jumper: it is the sea.</p><p><a href="#main">Instagram</a> · <a href="#main">TikTok</a></p></footer>

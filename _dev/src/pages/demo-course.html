@@ -1,14 +1,22 @@
 <!--@ title="Õpe Lab UX course — example design by Pilk" desc="Example landing page for a course: the twelve weeks are the page." layout="bare" i18n="off" robots="noindex" body="demo d-crs" type="landing" ex="course" -->
-<header class="dw cr-top"><a class="cr-logo" href="#main">Õpe Lab</a><a class="cr-apply" href="#apply">Apply {{i:arrow-right}}</a></header>
-<section class="dw cr-hero"><p class="cr-k">{{i:graduation-cap}}Evening course · starts 12 January</p><h1>Learn UX in 12 weeks.</h1><p>Two evenings a week, one real project, one portfolio case at the end. Tap a week to see what happens in it.</p></section>
-<section class="dw cr-map">
+<header class="cr-top"><div class="dw"><a class="cr-logo" href="#main">Õpe Lab</a><nav><a href="#weeks">Weeks</a><a href="#mentors">Mentors</a><a href="#price">Price</a><a href="#faq">FAQ</a></nav><a class="cr-apply" href="#apply">Apply</a></div></header>
+<section class="dw cr-hero"><div><p class="cr-k">{{i:graduation-cap}}Evening course · starts 12 January</p><h1>Learn UX in 12 weeks.</h1><p>Two evenings a week, one real project, one portfolio case at the end. Tap a week below to see what happens in it.</p></div>
+  <figure class="cr-photo"><img src="img/photo-course.jpg" width="1400" height="1045" alt="Paper wireframe sketches, sticky notes, a laptop and a coffee on a teal desk" fetchpriority="high"></figure></section>
+<ul class="dw cr-stats"><li>{{I:calendar-days}}<b>12 weeks</b><span>Tue and Thu, 18–21</span></li><li>{{I:users}}<b>12 seats</b><span>small on purpose</span></li><li>{{I:layers-2}}<b>1 case</b><span>for your portfolio</span></li></ul>
+<section class="dw cr-map" id="weeks">
   <ol class="cr-weeks" id="crWeeks"></ol>
   <div class="cr-detail" aria-live="polite"><p class="cr-k" id="crNo">Week 1</p><h2 id="crT">What UX is, and is not</h2><p id="crD">You take apart three apps you use every day and find where they lose people.</p></div>
 </section>
+<section class="dw cr-ment" id="mentors"><h2>Who teaches</h2>
+  <ul><li data-reveal><i>KT</i><b>Kadri Tamm</b><span>Product designer, ten years in fintech. Runs research weeks.</span></li><li data-reveal data-delay="80"><i>MP</i><b>Martin Põld</b><span>Design lead at a travel app. Runs structure and testing.</span></li><li data-reveal data-delay="160"><i>LS</i><b>Liisa Saar</b><span>Visual designer and type nerd. Runs the visual weeks.</span></li></ul></section>
 <section class="dw cr-fit"><h2>Is it for you?</h2>
   <ul id="crQ"><li><span>I can give six hours a week for three months.</span><button type="button" aria-pressed="false">Yes</button></li><li><span>I would rather ask users than guess.</span><button type="button" aria-pressed="false">Yes</button></li><li><span>I am fine showing unfinished work.</span><button type="button" aria-pressed="false">Yes</button></li></ul>
   <p class="cr-res" id="crRes" aria-live="polite">Answer honestly. Nobody is watching.</p></section>
-<section class="dw cr-pay" id="apply"><h2>One price, three ways to pay</h2>
-  <ul><li data-reveal><b>€890</b><span>once, before the start</span></li><li data-reveal data-delay="80"><b>€310 × 3</b><span>monthly, no interest</span></li><li data-reveal data-delay="160"><b>€0</b><span>if your employer pays: we send the invoice</span></li></ul>
-  <p>{{i:users}}Twelve seats. The group is small on purpose.</p></section>
-<footer class="dw cr-foot"><p>{{i:map-pin}}Telliskivi 60a, Tallinn, and online</p><p>hello@opelab.example</p></footer>
+<section class="dw cr-pay" id="price"><h2>One price, three ways to pay</h2>
+  <ul><li data-reveal><b>€890</b><span>once, before the start</span></li><li data-reveal data-delay="80"><b>€310 × 3</b><span>monthly, no interest</span></li><li data-reveal data-delay="160"><b>€0</b><span>if your employer pays: we send the invoice</span></li></ul></section>
+<section class="dw cr-applyf" id="apply"><div><h2>Apply</h2><p>We read every application and answer within three days. No test, no portfolio needed.</p></div>
+  <form class="df cr-form" novalidate><label>Name<input name="name" required autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label><label>What would you like to design?<textarea name="why" rows="3"></textarea></label><button type="submit">Send the application {{i:arrow-right}}</button></form></section>
+<section class="dw cr-faq" id="faq"><h2>Questions</h2>
+  <details><summary>Do I need to know Figma?</summary><p>No. Week one starts on paper; Figma comes in week five, taught from zero.</p></details>
+  <details><summary>Is it in English?</summary><p>The group speaks English. Mentors also answer in Estonian and Russian.</p></details></section>
+<footer class="cr-foot"><div class="dw"><a class="cr-logo" href="#main">Õpe Lab</a><p>{{i:map-pin}}Telliskivi 60a, Tallinn, and online</p><p>hello@opelab.example</p></div></footer>

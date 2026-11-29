@@ -1,0 +1,10 @@
+<!--@ title="Shop — udu. Example shop by Pilk" desc="Example: a skincare catalogue with filters by step, skin type and goal, and a quick add to the bag." layout="bare" robots="noindex" body="demo d-udu" type="shop" ex="skin" css="ex-skin" js="ex-skin-i18n ex-skin" -->
+{{part:skin-head}}
+<section class="u-sec u-page" data-tone="mint"><p class="u-k">Shop</p><h1 class="u-h1">all eight.</h1>
+  <div class="u-filt"><div><span class="u-fl">{{i:sliders-horizontal}}Step</span><div class="u-ch" data-f="step"><button type="button" aria-pressed="true" data-v="">all</button><button type="button" aria-pressed="false" data-v="cleanse">cleanse</button><button type="button" aria-pressed="false" data-v="treat">treat</button><button type="button" aria-pressed="false" data-v="moisturise">moisturise</button><button type="button" aria-pressed="false" data-v="protect">protect</button></div></div>
+    <div><span class="u-fl">{{i:droplet}}Skin</span><div class="u-ch" data-f="skin"><button type="button" aria-pressed="true" data-v="">any</button><button type="button" aria-pressed="false" data-v="dry">dry</button><button type="button" aria-pressed="false" data-v="oily">oily</button><button type="button" aria-pressed="false" data-v="combo">both</button><button type="button" aria-pressed="false" data-v="sensitive">sensitive</button></div></div>
+    <label class="u-sort">Sort<select id="uSort"><option value="">By step</option><option value="up">Price, low first</option><option value="down">Price, high first</option></select></label></div>
+  <p class="u-cnt" id="uCnt" aria-live="polite"></p>
+  <div class="u-grid u-grid-all" id="uAll"></div>
+  <p class="u-none" id="uNone" hidden>Nothing for that pair. <button type="button" id="uClear">Show all eight</button></p></section>
+{{part:skin-foot}}

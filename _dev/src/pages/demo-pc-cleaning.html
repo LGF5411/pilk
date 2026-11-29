@@ -1,0 +1,21 @@
+<!--@ title="Dust cleaning — Kord. Example site by Pilk" desc="Example: a service page for computer cleaning, with the temperature before and after, three packages and the usual questions." layout="bare" i18n="off" robots="noindex" body="demo d-pc" type="site" ex="pc" css="ex-pc" js="ex-pc" -->
+{{part:pc-head}}
+<section class="p-sec p-page p-clean" data-scrub><div><p class="p-k">Dust cleaning</p><h1>Hot and loud is dust, nine times in ten.</h1>
+    <p class="p-lead">Two years of dust turn a cooler into a blanket. We take it apart, clean it, change the thermal paste and measure the result.</p>
+    <a class="p-btn" href="demo-pc-book.html?fix=Dust+cleaning">Book a cleaning {{i:arrow-right}}</a></div>
+  <div class="p-gauge" id="pGauge"><svg viewBox="0 0 300 300" aria-hidden="true"><circle class="trk" cx="150" cy="150" r="120"/><circle class="arc" cx="150" cy="150" r="120" pathLength="100"/>
+      <g class="fan"><path d="M150 150c-30-50 10-80 30-60s0 40-30 60zM150 150c58 0 64 50 36 56s-36-26-36-56zM150 150c-28 50-74 30-66 2s38-14 66-2z"/><circle cx="150" cy="150" r="12"/></g></svg>
+    <p class="p-deg"><b id="pDeg">94</b><span>°C under load</span></p><p class="p-ba"><span class="is-on" id="pB">Before</span><span id="pA">After</span></p></div></section>
+<section class="p-sec"><div class="p-hdg"><p class="p-k">Three ways</p><h2>Pick by how long it has been.</h2></div>
+  <div class="p-pk"><div data-reveal><b>Dust clean</b><p class="p-pr">€35</p><p>Fans and vents blown and brushed clean. For computers cleaned in the last two years.</p><ul><li>{{i:check}}Fans, vents, filters</li><li>{{i:check}}Temperature measured</li><li>{{i:clock}}40 minutes, while you wait</li></ul></div>
+    <div data-reveal data-delay="60" class="is-top"><b>Clean + thermal paste</b><p class="p-pr">€55</p><p>The cooler comes off, old paste is replaced. The one most computers need.</p><ul><li>{{i:check}}Everything in Dust clean</li><li>{{i:check}}New thermal paste on CPU and GPU</li><li>{{i:check}}Two-hour load test</li><li>{{i:clock}}Same day</li></ul></div>
+    <div data-reveal data-delay="120"><b>Deep clean</b><p class="p-pr">€75</p><p>Full disassembly for laptops after a spill, a pet, or five years on a duvet.</p><ul><li>{{i:check}}Everything in Clean + paste</li><li>{{i:check}}Keyboard and board cleaned</li><li>{{i:check}}New thermal pads</li><li>{{i:clock}}1–2 days</li></ul></div></div></section>
+<section class="p-sec"><div class="p-hdg"><p class="p-k">Signs</p><h2>When it is time.</h2></div>
+  <ul class="p-signs"><li data-reveal>{{I:volume-2}}<b>The fan never stops</b><span>Even when you are only reading.</span></li><li data-reveal data-delay="60">{{I:thermometer}}<b>The case is hot to touch</b><span>Above the keyboard or under the laptop.</span></li><li data-reveal data-delay="120">{{I:gauge}}<b>It slows down after ten minutes</b><span>The processor is braking to protect itself.</span></li><li data-reveal data-delay="180">{{I:power-off}}<b>It switches off in games</b><span>The last protection before damage.</span></li></ul></section>
+<section class="p-sec"><div class="p-hdg"><p class="p-k">Questions</p><h2>Asked at the counter.</h2></div>
+  <div class="p-faq"><details open><summary>How often should a computer be cleaned?</summary><p>Every two years; every year with pets, carpets or smoking in the room. Laptops used on a bed or a sofa collect dust twice as fast.</p></details>
+    <details><summary>Will it really be 30 degrees cooler?</summary><p>Often, not always. Our usual result is 20–30 °C under load. We measure before and after and write both numbers on your receipt.</p></details>
+    <details><summary>Can I do it myself with a vacuum cleaner?</summary><p>For a desktop, carefully, yes: hold the fans still. A laptop has to be opened, and the paste under the cooler cannot be reached from outside.</p></details>
+    <details><summary>Does cleaning end my warranty?</summary><p>For most brands, no. If your computer is under the maker’s warranty, tell us and we will check their terms before opening it.</p></details></div></section>
+<section class="p-sec p-end"><h2>Bring it in, or we collect it.</h2><p>Diagnosis is free and takes a day. You hear the price before anything is opened.</p><a class="p-btn" href="demo-pc-book.html">Book a repair {{i:arrow-right}}</a></section>
+{{part:pc-foot}}

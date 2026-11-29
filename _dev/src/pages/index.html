@@ -1,15 +1,15 @@
-<!--@ title="Pilk — banner sets in every size, Tallinn" desc="One idea, every size: banner sets for screens, feeds and streets in English, Estonian and Russian. First sketch in 48 hours." js="home" body="p-home" -->
+<!--@ title="Pilk — websites and banner sets for small business, Tallinn" desc="Websites for small businesses and the banner sets that lead to them, in English, Estonian and Russian. You see the design before you pay." js="home" body="p-home" -->
 <section class="hero" id="top" aria-label="One banner, every size">
   <div class="hero-stage">
     <div class="hero-intro"><div class="hero-intro-in">
-      <p class="eyebrow">{{i:map-pin}}Banner studio · Tallinn</p>
-      <h1 class="h1">One idea. Every size.</h1>
-      <p class="lead">Banner sets for screens, feeds and streets. In English, Estonian and Russian.</p>
-      <div class="cta-row"><a class="btn" href="brief.html" data-magnet>Send a banner {{i:arrow-right}}</a><a class="link" href="shop.html">Shop sets</a></div>
+      <p class="eyebrow">{{i:map-pin}}Web and banner studio · Tallinn</p>
+      <h1 class="h1 h1-s">Websites for cafés, salons and shops.</h1>
+      <p class="lead">You see the design before you pay. We also make the banner sets that bring people to your site. In English, Estonian and Russian.</p>
+      <div class="cta-row"><a class="btn" href="#sites" data-magnet>See example sites {{i:arrow-right}}</a><a class="link" href="brief.html?type=test">Send a banner, get 3 sizes free</a></div>
       <ul class="proof">
-        <li>{{i:clock}}<b>48 h</b> to the first sketch</li>
-        <li>{{i:layers}}<b>12 sizes</b> for €390</li>
-        <li>{{i:shield-check}}<b>Passes</b> Google Ads checks</li>
+        <li>{{i:layout-grid}}<b>Websites</b> with the design shown first</li>
+        <li>{{i:shopping-bag}}<b>Online shops</b> with card payments</li>
+        <li>{{i:layers}}<b>Banner sets</b> in every ad size</li>
       </ul>
     </div></div>
     <div class="hero-canvas" id="heroCanvas">
@@ -18,15 +18,39 @@
       <div class="hero-spread" id="heroSpread" aria-hidden="true"></div>
       <div class="sel" aria-hidden="true"><i></i><i></i><i></i><i></i><span class="safe"><b>App buttons</b><b>App buttons</b></span><span class="sel-dim">300 × 250</span></div>
       <p class="hero-end"><span><b>26 sizes.</b> One idea, one price.</span><a class="link" href="shop.html">See the ready-made sets {{i:arrow-right}}</a></p>
-      <p class="hint">{{i:mouse}}Scroll: the banner changes size</p>
+      <p class="hint">{{i:layers}}One banner, shown in six ad sizes</p>
     </div>
     <div class="hero-foot">
       <label class="words-field"><span>{{i:type}}Your headline</span><input id="heroWords" maxlength="42" placeholder="Seen in a glance." autocomplete="off" spellcheck="false"><button type="button" class="words-reset" aria-label="Back to our headline" hidden>{{i:rotate-ccw}}</button></label>
       <div class="hero-meta">
         <div class="hero-cap" aria-live="polite"></div>
-        <div class="rail" aria-label="Jump to a size"></div>
+        <div class="rail-wrap"><button type="button" class="rail-arrow" data-d="-1" aria-label="Previous size">{{i:chevron-left}}</button><div class="rail" aria-label="Jump to a size"></div><button type="button" class="rail-arrow" data-d="1" aria-label="Next size">{{i:chevron-right}}</button></div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="sec" id="sites">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="h2" data-reveal>Whole websites you can click through</h2><p class="lead" data-reveal data-delay="80">Three made-up businesses, three finished sites. Open one and try the menu, the filters, the calculator. Yours starts from one of these, or from your own idea.</p></div>
+    <div class="ex-grid ex-3">
+    <article class="ex" data-reveal data-delay="0">
+      <a class="ex-win" href="demo-estate.html" tabindex="-1" aria-hidden="true"><span class="pg-bar"><i></i><i></i><i></i></span><img src="img/demo-estate.jpg" width="1200" height="750" alt="" loading="lazy"></a>
+      <h3>New homes</h3><p class="ex-idea">A full site of eight pages. The house draws itself as you scroll; inside are plans, filters and a loan calculator.</p><p class="ex-facts"><span>{{i:layout-grid}}Site with animation</span><span>{{i:euro}}from €2,400</span><span>{{i:clock}}5 weeks</span></p>
+      <p class="ex-links"><a class="link" href="demo-estate.html">Open the full example {{i:arrow-right}}</a><a class="link ex-start" href="brief.html?type=site&amp;ex=estate">Start from this one</a></p>
+    </article>
+    <article class="ex" data-reveal data-delay="60">
+      <a class="ex-win" href="demo-cafe.html" tabindex="-1" aria-hidden="true"><span class="pg-bar"><i></i><i></i><i></i></span><img src="img/demo-cafe.jpg" width="1200" height="750" alt="" loading="lazy"></a>
+      <h3>Café</h3><p class="ex-idea">A whole site of five pages. The first page is today’s menu; behind it are the full menu with filters, a catering calculator and a table booking.</p><p class="ex-facts"><span>{{i:layout-grid}}Small-business site</span><span>{{i:euro}}from €1,190</span><span>{{i:clock}}3 weeks</span></p>
+      <p class="ex-links"><a class="link" href="demo-cafe.html">Open the full example {{i:arrow-right}}</a><a class="link ex-start" href="brief.html?type=site&amp;ex=cafe">Start from this one</a></p>
+    </article>
+    <article class="ex" data-reveal data-delay="0">
+      <a class="ex-win" href="demo-pc.html" tabindex="-1" aria-hidden="true"><span class="pg-bar"><i></i><i></i><i></i></span><img src="img/demo-pc.jpg" width="1200" height="750" alt="" loading="lazy"></a>
+      <h3>Computer service</h3><p class="ex-idea">A whole site of seven pages, strict and dense: say what is wrong and see the price, then a searchable price list and an upgrade calculator.</p><p class="ex-facts"><span>{{i:layout-grid}}Small-business site</span><span>{{i:euro}}from €1,190</span><span>{{i:clock}}3 weeks</span></p>
+      <p class="ex-links"><a class="link" href="demo-pc.html">Open the full example {{i:arrow-right}}</a><a class="link ex-start" href="brief.html?type=site&amp;ex=pc">Start from this one</a></p>
+    </article>
+    </div>
+    <div class="ladder" data-reveal><ul><li>{{i:panel-top}}<b>Landing page</b>from €490</li><li>{{i:layout-grid}}<b>Small-business site</b>from €1,190</li><li>{{i:sparkles}}<b>Site with animation</b>from €2,400</li><li>{{i:shopping-bag}}<b>Online shop</b>from €1,900</li></ul><a class="btn btn-line" href="web.html">All designs and what is included {{i:arrow-right}}</a></div>
   </div>
 </section>
 
@@ -48,7 +72,7 @@
         <div class="blink-a busy"><div class="busy-in">
           <p class="busy-logo">KODU<span>STORE</span></p><p class="busy-mega">MEGA SALE!!!</p>
           <p class="busy-burst">UP TO<b>−50%</b>OFF*</p>
-          <ul class="busy-list"><li>Shoes −20%</li><li>Coats −30%</li><li>Bags −50%*</li><li>Hats −15%</li></ul>
+          <ul class="busy-list"><li>New arrivals!</li><li>Coats −30%</li><li>Top brands</li><li>Gift cards</li></ul>
           <p class="busy-free">FREE DELIVERY!</p>
           <p class="busy-small">*Selected models only. Free delivery on orders over €50. Offer valid this week while stocks last. Cannot be combined.</p>
           <p class="busy-btns"><span>BUY NOW</span><span>MORE INFO</span></p>
@@ -98,10 +122,6 @@
       </details>
     </div>
   </div>
-</section>
-
-<section class="sec-tight" id="web">
-  <div class="wrap"><div class="custom-cta" data-reveal><div><h2 class="h3">And the page your banner leads to</h2><p class="note">Landing pages from €490, small-business sites from €1,190, SEO setup for €190.</p></div><div class="cta-row"><a class="btn btn-line" href="web.html">See websites {{i:arrow-right}}</a></div></div></div>
 </section>
 
 <section class="sec-tight" id="dont">
@@ -237,6 +257,16 @@
       <details><summary>How do I pay? {{i:plus}}</summary><div class="qa-a"><p>By invoice, VAT included. For custom work: half after you approve the free first sketch, half on delivery. Ready-made sets are paid at checkout.</p></div></details>
     </div>
   </div>
+</section>
+
+<section class="sec-tight" id="offer">
+  <div class="wrap"><div class="offer" data-reveal><p class="offer-k">{{i:badge-percent}}First-order offer</p>
+    <p class="offer-p"><span><b>€20</b>one banner</span><span><b>€50</b>three sizes</span></p>
+    <div><p class="note">A new banner designed for you, in the sizes you pick. Once per new client, so you can see how we work before a bigger order.</p><a class="btn" href="brief.html?type=first">Take the offer {{i:arrow-right}}</a></div></div></div>
+</section>
+
+<section class="sec-tight" id="who" data-owner>
+  <div class="wrap"><div class="who" data-reveal><span class="who-av" aria-hidden="true">{{owner.initial}}</span><div><h2 class="h3">One person answers: {{owner}}</h2><p class="note">Pilk is a one-designer studio in Tallinn. I design, build and reply myself, in Estonian, Russian or English, so nothing gets lost between a manager and a maker.</p></div><a class="btn btn-line" href="contact.html">Write to me {{i:arrow-right}}</a></div></div>
 </section>
 
 <section class="sec" id="start">
